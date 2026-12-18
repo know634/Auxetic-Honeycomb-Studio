@@ -1,0 +1,14 @@
+{
+ "revision": "01.0, fixed before V1-V5 runs",
+ "linear_mm": 1e-6, "orthogonality": 1e-9, "degrees": 1e-7,
+ "basis": "AHS endpoints use 1e-6 mm. Use a stricter dimensionless check on analytic dot products and a separate sub-display angle threshold for unrounded vectors. Six-place labels allow half a last digit. No equivalence claim between sampled and continuous curves.",
+ "r_half": [[10,20],[5,12.5],[6,6],[4,18],[0,20],[10,0]],
+ "P":[30,20],"Q":[0,20],"via":[15,25],
+ "waves":[[2,0,1],[2,0,0.75],[15,0.25,0.75],[2,1,1]],
+ "translation":[0,20],"points":[201,401,801],
+ "seams":"Full wave vs translated reverse-traversal full wave. Negative control against a straight neighbour. Equal arclength fractions on observed polylines, including ends, doubling intervals twice. Independently densify ideal wave too.",
+ "V4":"GE-006-array file, demand valid union of one component with nine holes. Retain its original settings.",
+ "V5":"Unchanged reference.py, default atol 1e-6, rtol 0, stock and made atol 1e-6 mm^2 rtol 1e-8, exact discrete comparisons per harness.",
+ "V6":"Compare the supplied records separately. Count only legible entities and report unlinked items.",
+ "material":"Compare transcription at source precision and roundtrip units to relative tolerance 1e-12."
+}
