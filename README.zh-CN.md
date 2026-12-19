@@ -128,7 +128,7 @@ python -m unittest -v test_checks
 
 Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures*. Methods report, version 1.0.0. [https://doi.org/10.5281/zenodo.25383597](https://doi.org/10.5281/zenodo.25383597)
 
-[引用文件](CITATION.cff) · [作者主页](https://github.com/know634) · [know634@foxmail.com](mailto:know634@foxmail.com)
+[引用文件](CITATION.cff) · [作者主页](https://github.com/know634) · [ORCID: 0009-0001-5149-4499](https://orcid.org/0009-0001-5149-4499) · [know634@foxmail.com](mailto:know634@foxmail.com)
 
 ## 授权范围
 

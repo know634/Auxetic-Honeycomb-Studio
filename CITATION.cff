@@ -6,12 +6,14 @@ version: "1.0.0"
 authors:
   - family-names: Xu
     given-names: Genrong
+    orcid: "https://orcid.org/0009-0001-5149-4499"
 preferred-citation:
   type: report
   title: "Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures"
   authors:
     - family-names: Xu
       given-names: Genrong
+      orcid: "https://orcid.org/0009-0001-5149-4499"
   year: 2026
   version: "1.0.0"
   doi: "10.5281/zenodo.25383597"

@@ -128,7 +128,7 @@ The desktop application, its regression corpus and Abaqus are separately distrib
 
 Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures*. Methods report, version 1.0.0. [https://doi.org/10.5281/zenodo.25383597](https://doi.org/10.5281/zenodo.25383597)
 
-[Citation file](CITATION.cff) · [Author profile](https://github.com/know634) · [know634@foxmail.com](mailto:know634@foxmail.com)
+[Citation file](CITATION.cff) · [Author profile](https://github.com/know634) · [ORCID: 0009-0001-5149-4499](https://orcid.org/0009-0001-5149-4499) · [know634@foxmail.com](mailto:know634@foxmail.com)
 
 ## Licensing
 
