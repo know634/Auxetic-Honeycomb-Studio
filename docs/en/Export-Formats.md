@@ -1,0 +1,12 @@
+[AHS Desktop](../../README.md) · [简体中文](../zh-CN/Export-Formats.md) · [FAQ](FAQ.md)
+
+# Choose an exchange format
+
+Keep the `.auxjson` project for future edits. In **01** choose a cell, array or prepared specimen. The specimen uses its assembly datum. In **03**, inspect the edited wire, then use MakeWall for section and solid output. All design lengths use millimetres.
+
+- **DXF · CAD** — Choose wire for centreline editing or closed boundaries for cutting. Check the imported scale, inner loops and duplicate edges.
+- **SVG · drawings** — Choose wire or section for vector diagrams. Check holes and physical size after scaling in a graphics tool. For spatial cells, 01 offers labelled XY, XZ and YZ projections in DXF and SVG.
+- **STEP · solid CAD** — In 01, CadQuery / OCCT builds analytic surfaces for rings, horseshoe arcs and spatial rods. 021 and 026 retain sampled curves. In 03 the solid is extruded from a sampled profile. Inspect small radii and depth in the receiving CAD system.
+- **STL · slicing** — Import the binary triangle mesh as mm. Inspect connectivity, thin walls, minimum clearance and overall dimensions before printing.
+
+Geometry exports omit platens, annotations and construction guides. Design real joints for 022–025 before printing separate ideal-hinge plates. Test a small array before a large spatial STEP union. For contact, loading and mesh settings use [02 and its Python script](Simulation-Studio.md).

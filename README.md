@@ -1,10 +1,76 @@
-# Auxetic Honeycomb Studio | Geometry checks
+# Auxetic Honeycomb Studio
 
-[简体中文](README.zh-CN.md) · Methods report 1.0.0 · Genrong Xu
+[简体中文](README.zh-CN.md) · **Desktop 1.0.0** · Windows x64 · [38 cells](docs/en/Library38.md) · [Methods report](https://doi.org/10.5281/zenodo.25383597) · [Commercial enquiries](mailto:know634@foxmail.com)
 
-**Research companion for AHS Desktop 1.0.0** · [Read the report on Zenodo](https://doi.org/10.5281/zenodo.25383597)
+**Spend less time redrawing honeycombs. Change a cell, build an array and prepare a compression specimen.**
 
-This repository contains the geometry checks and reference data. AHS Desktop is separately licensed and is not included.
+![AHS Desktop · 012 hexachiral lattice with a highlighted repeating unit](assets/cover.png)
+
+Suppose you change the radius of every ring in a hexachiral sheet. The ribs need new contact points, the repeat distance changes and the plates must fit a different specimen. In AHS, edit the radius once, inspect the rebuilt pattern and send the new specimen to the compression workspace. Keep the previous design as a separate project for comparison.
+
+**Interested in AHS Desktop?** [Email Genrong Xu](mailto:know634@foxmail.com) with your cell type, target file and downstream tool. This repository provides illustrated guides and runnable research checks. The Windows application is licensed separately.
+
+**Choose your workspace** · [01 Cell Studio](docs/en/Cell-Studio.md) → [02 Simulation Studio](docs/en/Simulation-Studio.md) for compression. For custom geometry, start directly in [03 Geometry Editor](docs/en/Geometry-Editor.md).
+
+## What can I take into my next tool?
+
+| Task | Reuse in AHS | Take away |
+|---|---|---|
+| Change dimensions | Cell rules, construction steps and repeat vectors | Editable `.auxjson` project |
+| Prepare a part | Repeat the profile, set wall width and extrusion depth | DXF / SVG contours, STEP solid or STL mesh |
+| Set up compression | Start from a supported specimen and review seven modules | Abaqus/CAE Python script |
+| Compare runs | Read paired histories or an independent XY series | CSV workflow, figures and PDF |
+
+## Pick a starting shape
+
+[![Library38 · eight groups, IDs 001–038](assets/library.png)](docs/en/Library38.md)
+
+**38 constructions · 8 families · 60 presets.** Start with a square grid as a reference, compare three kinds of chiral connections or inspect a spatial truss. Open the [illustrated catalogue](docs/en/Library38.md) for individual drawings, inputs, source links and script coverage. A catalogue entry describes geometry. Its mechanical response depends on the specimen and loading.
+
+## Cell Studio · Follow the geometry of a ring and its six ribs
+
+**012 / Hexachiral** · Set the centreline radius to 10 mm and half a rib to 20 mm. The full rib spans 40 mm. The centre spacing is 44.72136 mm. Try a radius of 15 mm with the same rib and the spacing becomes 50 mm. The two layouts now have different footprints even at the same cell count.
+
+![012 · Cell Studio](assets/views/s1.png)
+
+[Build the specimen in Cell Studio](docs/en/Cell-Studio.md) · [Derive the tangent points and periods](docs/en/Derivations.md)
+
+## Geometry Editor · Draw a variation without rebuilding the cell
+
+**006 / Re-entrant hexagon** · In Geometry Editor, select a straight rib and preview an arc, parabola, catenary or sine wave between its endpoints. Here both repeating edges receive the same 2 mm wave before the cell is copied.
+
+![006 · straight edges, matched waves and nine repeats](assets/wave.png)
+
+The 3 × 3 example produces one connected wall region with nine openings. Save the editable design and choose a manufacturing format. This canvas is independent of the compression workflow.
+
+[Try the edge replacement](docs/en/Geometry-Editor.md) · [Choose DXF, SVG, STEP or STL](docs/en/Export-Formats.md)
+
+## Simulation Studio · Prepare a compression model in Abaqus/CAE
+
+**005 / Double Arrowhead** · This separate example starts in Cell Studio. A 12 × 8 specimen arrives in Simulation Studio with its platens. Choose a material card, check the loading direction and review the mesh before exporting Python.
+
+![005 · AHS material card and prepared 12 × 8 specimen](assets/views/property.png)
+
+Run the script in Abaqus/CAE 2026. The saved example contains **135,360 specimen elements** and **612 per platen**. You can inspect the assembly and revise the model before submitting a job.
+
+![005 · generated model in Abaqus/CAE 2026](assets/views/cae.png)
+
+**49 of 60 presets** support script generation. The example above ends at model creation. After your own run, use its paired Post script to extract CSV histories, plot force and displacement, review energy and export a PDF. The guide uses a **separate synthetic 2 × 2 dataset** to show the plotting tools.
+
+[Seven modules and results](docs/en/Simulation-Studio.md) · [Explore seven titanium tables](docs/en/Material-Library.md)
+
+## Getting AHS Desktop
+
+[know634@foxmail.com](mailto:know634@foxmail.com) · [Installation, compatibility and licensing FAQ](docs/en/FAQ.md)
+
+On Windows x64, extract the release to its permanent folder. Initialize online once, then launch locally. If you move or rename the folder or a parent, extract a fresh copy and initialize again. Obtain Abaqus/CAE 2026 separately to run the modelling scripts. You can explore the geometry, export parts and read CSV files without it.
+
+## Research companion
+
+[Read the methods report](https://doi.org/10.5281/zenodo.25383597) · [Verification files](verification/README.md) · Python 3.10+ · 19 tests
+
+<details>
+<summary>Why can a shared edge match at both ends and still miss by 2 mm? Open the experiment and V1–V4 commands.</summary>
 
 **Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures**
 
@@ -43,6 +109,8 @@ The [companion guide](verification/README.md) explains units and outputs. The [c
 
 The desktop application, its regression corpus and Abaqus are separately distributed. This companion contains no solver database. The 12 × 8 preprocessing record ends at a model save. The distinct 2 × 2 example in the paper uses synthetic histories. Neither establishes a validated mechanical response.
 
+</details>
+
 ## Citation
 
 Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures*. Methods report, version 1.0.0. [https://doi.org/10.5281/zenodo.25383597](https://doi.org/10.5281/zenodo.25383597)
@@ -52,3 +120,5 @@ Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parame
 ## Licensing
 
 The [MIT License](verification/LICENSE-MIT.txt) covers the two Python scripts. Original documentation, figures and data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain their respective terms.
+
+[Licensing details](LICENSING.md) · [Changelog](CHANGELOG.md)
