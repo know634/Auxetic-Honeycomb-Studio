@@ -2,15 +2,16 @@
 
 [简体中文](README.zh-CN.md) · **Desktop 1.0.0** · Windows x64 · [38 cells](docs/en/Library38.md) · [Methods report](https://doi.org/10.5281/zenodo.25383597) · [Commercial enquiries](mailto:know634@foxmail.com)
 
-**Spend less time redrawing honeycombs. Change a cell, build an array and prepare a compression specimen.**
+**Design cellular structures for 3D printing and finite element simulation.**
 
 ![AHS Desktop · 012 hexachiral lattice with a highlighted repeating unit](assets/cover.png)
 
-Suppose you change the radius of every ring in a hexachiral sheet. The ribs need new contact points, the repeat distance changes and the plates must fit a different specimen. In AHS, edit the radius once, inspect the rebuilt pattern and send the new specimen to the compression workspace. Keep the previous design as a separate project for comparison.
+Change a ring radius or reshape a rib without redrawing the entire honeycomb. AHS Desktop helps you build an array, give its walls thickness and prepare a solid for slicing. For compression studies, carry a supported specimen and its platens into Abaqus/CAE model setup.
 
 **Interested in AHS Desktop?** [Email Genrong Xu](mailto:know634@foxmail.com) with your cell type, target file and downstream tool. This repository provides illustrated guides and runnable research checks. The Windows application is licensed separately.
 
-**Choose your workspace** · [01 Cell Studio](docs/en/Cell-Studio.md) → [02 Simulation Studio](docs/en/Simulation-Studio.md) for compression. For custom geometry, start directly in [03 Geometry Editor](docs/en/Geometry-Editor.md).
+- **3D printing** · Start with a [library cell](docs/en/Cell-Studio.md) or draw a custom profile in [Geometry Editor](docs/en/Geometry-Editor.md). Use MakeWall on the canvas and [export STL or STEP](docs/en/Export-Formats.md). No Abaqus installation required.
+- **Simulation** · Send a supported Cell Studio specimen to [Simulation Studio](docs/en/Simulation-Studio.md). Review the material, contact, loads and mesh before generating an Abaqus/CAE script.
 
 ## What can I take into my next tool?
 
@@ -41,7 +42,19 @@ Suppose you change the radius of every ring in a hexachiral sheet. The ribs need
 
 ![006 · straight edges, matched waves and nine repeats](assets/wave.png)
 
-The 3 × 3 example produces one connected wall region with nine openings. Save the editable design and choose a manufacturing format. This canvas is independent of the compression workflow.
+## MakeWall · From sketch to 3D printing
+
+Try two wall thicknesses on the same array. Keep the centreline sketch, change the wall thickness and run **MakeWall** again. AHS builds the wall section across the array, so you can inspect the joints and openings without offsetting and trimming each rib by hand.
+
+![006 geometry illustration showing the wire array, wall section with nine openings and extruded solid](assets/makewall.png)
+
+*Geometry illustration based on the 006 desktop example. The 3 × 3 array has a 1.2 mm wall and a 10 mm extrusion depth.*
+
+1. **Inspect the section.** This example has one continuous region and nine openings. After changing the thickness, check the narrowest opening and the joints.
+2. **Choose the output.** Export the solid as **STL** for slicing or **STEP** for further CAD work. Choose **DXF** or **SVG** for 2D profiles.
+3. **Preview the layers.** Import the STL in millimetres. Check overall dimensions, wall paths and gaps against your printer and material before printing.
+
+Save the editable project to try another thickness later. Custom canvas geometry follows this manufacturing workflow independently of the compression module.
 
 [Try the edge replacement](docs/en/Geometry-Editor.md) · [Choose DXF, SVG, STEP or STL](docs/en/Export-Formats.md)
 

@@ -2,15 +2,16 @@
 
 [English](README.md) · **桌面版 1.0.0** · Windows x64 · [38 种胞元](docs/zh-CN/Library38.md) · [方法报告](https://doi.org/10.5281/zenodo.25383597) · [商业咨询](mailto:know634@foxmail.com)
 
-**从胞元参数到压缩试件，少做重复建模，把时间留给构型设计与力学研究。**
+**从胞元设计到 3D 打印与有限元仿真。**
 
 ![AHS Desktop · 012 六手性阵列与高亮重复单元](assets/cover.png)
 
-假设你要把六手性蜂窝的圆环半径改大。每根肋的切点要重找，阵列节距跟着变，压板也得按新试件重新布置。在 AHS 里，改一次半径就能查看更新后的胞元和阵列。检查装配后，将新试件送到压缩建模页，旧方案另存一份方便比较。
+改圆环半径、换肋的形状，不用从头重画整片蜂窝。AHS 桌面版可以把胞元排成阵列，加厚并生成实体，交给切片软件。做压缩研究时，还能把受支持的试件和压板一起带入 Abaqus 建模流程。
 
 **想用 AHS 桌面版？** [联系 Genrong Xu](mailto:know634@foxmail.com)，说说你想做的构型、目标文件和下游软件。这里公开产品图解和可运行的研究复核资料，Windows 桌面版单独授权。
 
-**按任务进入**　压缩试件走 [01 胞元设计](docs/zh-CN/Cell-Studio.md) → [02 仿真准备](docs/zh-CN/Simulation-Studio.md)。想自己画曲线，直接进 [03 几何画布](docs/zh-CN/Geometry-Editor.md)。
+- **3D 打印**　从[构型库](docs/zh-CN/Cell-Studio.md)选型，或在[几何画布](docs/zh-CN/Geometry-Editor.md)自由设计。画布上用 MakeWall 加厚成形，再[导出 STL 或 STEP](docs/zh-CN/Export-Formats.md)。这条路线无需安装 Abaqus。
+- **有限元仿真**　从 Cell Studio 把受支持的试件送入 [Simulation Studio](docs/zh-CN/Simulation-Studio.md)，确认材料、接触、载荷和网格后，生成 Abaqus/CAE 建模脚本。
 
 ## 做完能带走什么？
 
@@ -41,7 +42,19 @@
 
 ![006 · 原始直边、上下配对波形与九个副本](assets/wave.png)
 
-这个 3 × 3 示例加厚后得到一个连通材料区和九个孔。保留可编辑工程，再选制造交换格式。画布独立工作，自定义图形不直接送入压缩模块。
+## MakeWall · 从草图到 3D 打印
+
+同一套阵列想试两种壁厚？保留中心线草图，改壁厚后再点一次 **MakeWall**。AHS 会为整套阵列生成墙体截面，省去逐根偏移、修剪和处理交接处的重复操作。
+
+![006 几何示意图，依次展示阵列骨架、带九个孔的加厚截面与拉伸实体](assets/makewall.png)
+
+*根据桌面版 006 示例绘制。阵列为 3 × 3，壁厚 1.2 mm，拉伸深度 10 mm。*
+
+1. **看截面。** 本例得到 1 个连通材料区、9 个孔。改变壁厚后，重点检查最窄的开口和肋的连接处。
+2. **选格式。** 交给切片软件用 **STL**，继续在 CAD 里加工用 **STEP**，只需要二维轮廓可选 **DXF** 或 **SVG**。
+3. **预览切片。** 按毫米导入 STL，核对外形尺寸，再结合打印机和材料逐层检查薄壁走线与间隙。
+
+保存可编辑工程，下一轮可以直接改壁厚。画布自定义几何走独立制造流程，不直接送入压缩模块。
 
 [跟着界面完成替边](docs/zh-CN/Geometry-Editor.md) · [选择 DXF、SVG、STEP 或 STL](docs/zh-CN/Export-Formats.md)
 
