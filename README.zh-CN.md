@@ -1,6 +1,6 @@
 # Auxetic Honeycomb Studio
 
-[English](README.md) · **桌面版 1.0.0** · Windows x64 · [38 种胞元](docs/zh-CN/Library38.md) · [方法报告](https://doi.org/10.5281/zenodo.25383597) · [商业咨询](mailto:know634@foxmail.com)
+[English](README.md) · **桌面版 1.0.1** · Windows x64 · [38 种胞元](docs/zh-CN/Library38.md) · [方法报告](https://doi.org/10.5281/zenodo.25383597) · [桌面版授权](LICENSING.md)
 
 **从胞元设计到 3D 打印与有限元仿真。**
 
@@ -8,7 +8,7 @@
 
 改圆环半径、换肋的形状，不用从头重画整片蜂窝。AHS 桌面版可以把胞元排成阵列，加厚并生成实体，交给切片软件。做压缩研究时，还能把受支持的试件和压板一起带入 Abaqus 建模流程。
 
-**想用 AHS 桌面版？** [联系 Genrong Xu](mailto:know634@foxmail.com)，说说你想做的构型、目标文件和下游软件。这里公开产品图解和可运行的研究复核资料，Windows 桌面版单独授权。
+本仓库公开产品图解和可运行的研究复核资料。Windows 桌面程序及工程源码单独授权，详见[个人与组织许可对照](LICENSING.md)。
 
 - **3D 打印**　从[构型库](docs/zh-CN/Cell-Studio.md)选型，或在[几何画布](docs/zh-CN/Geometry-Editor.md)自由设计。画布上用 MakeWall 加厚成形，再[导出 STL 或 STEP](docs/zh-CN/Export-Formats.md)。这条路线无需安装 Abaqus。
 - **有限元仿真**　从 Cell Studio 把受支持的试件送入 [Simulation Studio](docs/zh-CN/Simulation-Studio.md)，确认材料、接触、载荷和网格后，生成 Abaqus/CAE 建模脚本。
@@ -73,6 +73,8 @@
 [七个建模模块与结果页](docs/zh-CN/Simulation-Studio.md) · [查阅七组钛合金分位表](docs/zh-CN/Material-Library.md)
 
 ## 获取桌面版
+
+[授权对照与获取方式](LICENSING.md) · [知乎实机演示与组织名录](https://zhuanlan.zhihu.com/p/2118304742870995180)
 
 [know634@foxmail.com](mailto:know634@foxmail.com) · [安装、兼容性与授权 FAQ](docs/zh-CN/FAQ.md)
 

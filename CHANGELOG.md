@@ -1,5 +1,10 @@
 # Changelog · 更新记录
 
+## 2026-12-21 · Desktop licensing guide · 桌面版授权说明
+
+- Added a [Desktop 1.0.1 licence comparison](LICENSING.md), eligibility notes, purchase links and the public team directory link. Research materials and their licences are unchanged.
+- 新增桌面版 1.0.1 个人与组织许可对照、使用资格提示、获取方式及知乎名录入口。仅更新文档，公开研究资料及其许可不变。
+
 ## 2026-12-19 · Product documentation · 产品文档
 
 - Expanded the [English](README.md) and [Chinese](README.zh-CN.md) guides with Library38, three illustrated workflows, material sources, exchange formats and commercial enquiries.

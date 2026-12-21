@@ -1,6 +1,6 @@
 # Auxetic Honeycomb Studio
 
-[简体中文](README.zh-CN.md) · **Desktop 1.0.0** · Windows x64 · [38 cells](docs/en/Library38.md) · [Methods report](https://doi.org/10.5281/zenodo.25383597) · [Commercial enquiries](mailto:know634@foxmail.com)
+[简体中文](README.zh-CN.md) · **Desktop 1.0.1** · Windows x64 · [38 cells](docs/en/Library38.md) · [Methods report](https://doi.org/10.5281/zenodo.25383597) · [Desktop licensing](LICENSING.md)
 
 **Design cellular structures for 3D printing and finite element simulation.**
 
@@ -8,7 +8,7 @@
 
 Change a ring radius or reshape a rib without redrawing the entire honeycomb. AHS Desktop helps you build an array, give its walls thickness and prepare a solid for slicing. For compression studies, carry a supported specimen and its platens into Abaqus/CAE model setup.
 
-**Interested in AHS Desktop?** [Email Genrong Xu](mailto:know634@foxmail.com) with your cell type, target file and downstream tool. This repository provides illustrated guides and runnable research checks. The Windows application is licensed separately.
+This repository provides illustrated guides and runnable research checks. The Windows application and its source are licensed separately. [Compare individual and team licences](LICENSING.md).
 
 - **3D printing** · Start with a [library cell](docs/en/Cell-Studio.md) or draw a custom profile in [Geometry Editor](docs/en/Geometry-Editor.md). Use MakeWall on the canvas and [export STL or STEP](docs/en/Export-Formats.md). No Abaqus installation required.
 - **Simulation** · Send a supported Cell Studio specimen to [Simulation Studio](docs/en/Simulation-Studio.md). Review the material, contact, loads and mesh before generating an Abaqus/CAE script.
@@ -73,6 +73,8 @@ Run the script in Abaqus/CAE 2026. The saved example contains **135,360 specimen
 [Seven modules and results](docs/en/Simulation-Studio.md) · [Explore seven titanium tables](docs/en/Material-Library.md)
 
 ## Getting AHS Desktop
+
+[Compare licences and get Desktop](LICENSING.md) · [Demo and public team directory (Chinese)](https://zhuanlan.zhihu.com/p/2118304742870995180)
 
 [know634@foxmail.com](mailto:know634@foxmail.com) · [Installation, compatibility and licensing FAQ](docs/en/FAQ.md)
 

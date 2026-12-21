@@ -2,11 +2,52 @@
 
 Copyright © 2026 Genrong Xu. [Contact](mailto:know634@foxmail.com) · [English](README.md) · [中文](README.zh-CN.md)
 
-## AHS Desktop
+## AHS Desktop 1.0.1 · Windows x64
 
-AHS Desktop is a separately licensed commercial application. This repository distributes product documentation and the public research companion. It contains no Desktop installer, application source or runtime. Please contact the author for Desktop access and licensing.
+桌面程序和工程源码单独授权。本仓库仅提供产品说明及公开研究复核资料。以下为《AHS 软件许可协议 1.1》的选购摘要，具体权利以订购时确认的协议、订单或书面授权记录为准。既有订单沿用原约定。
 
-AHS 桌面版为单独授权的商业软件。本仓库分发产品说明及公开研究复核资料，不含桌面安装包、应用源码或运行环境。获取软件及商业授权请联系作者。
+The application and its source are licensed separately and are not distributed here. This guide summarizes AHS Software License Agreement 1.1. The agreement, order or written authorization confirmed at purchase governs. Existing orders keep their original terms.
+
+### 使用资格 · Eligibility
+
+**仅限学习、教学演示和非商业科研。** 两档均不涵盖企业产品研发、收费服务、商业交付或对外产品集成。首次初始化会联网安装 CasADi 3.8.2。即使不用 STEP，也请先核对 Windows 包中 METIS 4.0 的许可。其免费教学和科研使用限非营利机构和美国政府机构，其他组织仅限评估，进一步使用须事先获批。未经批准不可销售或再分发 METIS。个人科研用途或购买组织授权均不能自动满足这些条件。
+
+**Study, teaching demonstrations and non-commercial research only.** Neither option covers corporate product development, paid services, commercial delivery or integration into products for others. Initial setup downloads CasADi 3.8.2 even if you skip STEP. The Windows package includes METIS 4.0 terms limiting free educational and research use to non-profit institutions and US government agencies. Other organizations may evaluate only and need prior approval for further use. Sale or redistribution of METIS requires approval. Neither personal research nor a team purchase establishes eligibility.
+
+购买、领取或下载前，请先阅读 `license.txt` 和 `THIRD_PARTY_NOTICES.txt`。可[向作者索取原文](mailto:know634@foxmail.com)。资格未确认时请暂停购买、下载及安装，并向相应权利方核实。Abaqus 软件和许可须自备。
+
+Before purchase, redemption or download, [request both documents](mailto:know634@foxmail.com) and read them. If unsure, confirm eligibility with the rights holder before purchase, download or installation. Abaqus and its licence are separate.
+
+### 许可对照 · Licence comparison
+
+| 授权范围 / Scope | 个人 / Individual | 组织 / Team |
+|---|:---:|:---:|
+| 使用者 / Users | 指定本人，可用多台设备 / One named user, multiple devices | 一个登记团队，最多 10 人 / One registered team, up to 10 members |
+| 遵守协议期间永久使用所购版本 / Perpetual use of the purchased version under the agreement | ✓ | ✓ |
+| 桌面程序、工程源码及部署说明 / Application, source and setup guide | ✓ | ✓ |
+| 免费获得作者发布的 1.0.x 缺陷修复 / Published 1.0.x bug fixes at no extra cost | ✓ | ✓ |
+| 授权范围内修改源码与 AI 辅助开发 / In-scope changes and AI-assisted development | ✓ | ✓ |
+| 论文发表、教学演示与非商业科研 / Publication, teaching demos and non-commercial research | ✓ | ✓ |
+| 团队内部共享 AHS 自有源码、修改版和工程 / Internal sharing of AHS-owned source, modifications and projects | — | ✓ |
+| 团队成员更替 / Member replacement | — | ✓ |
+| 组织登记与核验 / Team registration and verification | — | ✓ |
+| 企业研发、商业交付或收费服务 / Corporate R&D, commercial delivery or paid services | — | — |
+| 对外分发或转售软件及源码 / External distribution or resale of software or source | — | — |
+
+组织人数按有权访问的名单计算，与同时启动人数无关。换人前须收回原成员权限并清理其团队许可副本。共享范围不跨团队，也不包含转发第三方安装包或完整运行环境的权利。使用外部 AI 服务前须核对代码和数据的上传权限。
+
+The limit counts everyone with access, regardless of concurrent use. Revoke departing members’ access and remove their team copies before replacement. Sharing excludes other teams, third-party installers and complete runtime environments. Check permissions before uploading code or data to external AI services.
+
+### 获取桌面版 · Get Desktop
+
+两档交付相同，授权范围不同。符合条件的原全家桶用户请先凭原订单核实个人授权福利，避免重复购买。代付款人不自动取得使用权。
+
+Both options deliver the same package. Previous bundle owners should check their individual entitlement before purchasing again. Paying for someone else does not grant access.
+
+- [个人授权 · Individual · ¥199](https://mbd.pub/o/bread/YZaZlp5waQ==)
+- [组织授权 · Team · ¥1,999](https://mbd.pub/o/bread/YZaZlp9uZQ==)
+
+[知乎技术文章与已授权组织名录 · Technical article and public team directory](https://zhuanlan.zhihu.com/p/2118304742870995180)。仅经同意列名，未列名的团队可凭订单私下核验。个人不列名。Only consenting teams are listed. Unlisted teams can verify privately using their orders. Individuals are not listed.
 
 ## Verification scripts · 复核脚本
 
