@@ -22,7 +22,7 @@ Before purchase, redemption or download, [request both documents](mailto:know634
 
 | 授权范围 / Scope | 个人 / Individual | 组织 / Team |
 |---|:---:|:---:|
-| 使用者 / Users | 指定本人，可用多台设备 / One named user, multiple devices | 一个登记团队，最多 10 人 / One registered team, up to 10 members |
+| 使用者 / Users | 指定本人，可用多台设备 / One named user, multiple devices | 一个登记团队，每份最多 10 人（可叠加购买） / One registered team, up to 10 members per licence (multiple licences may be combined) |
 | 遵守协议期间永久使用所购版本 / Perpetual use of the purchased version under the agreement | ✓ | ✓ |
 | 桌面程序、工程源码及部署说明 / Application, source and setup guide | ✓ | ✓ |
 | 已有 1.0 许可者免费获取已发布的 1.0.x 修复 / Published 1.0.x fixes included for 1.0 licence holders | ✓ | ✓ |
@@ -38,9 +38,9 @@ Before purchase, redemption or download, [request both documents](mailto:know634
 
 Feature upgrades depend on the order, agreement or written authorization. Abaqus requires its own licence.
 
-组织人数按有权访问的名单计算，与同时启动人数无关。换人前须收回原成员权限并清理其团队许可副本。共享范围不跨团队，也不包含转发第三方安装包或完整运行环境的权利。使用外部 AI 服务前须核对代码和数据的上传权限。
+同一登记团队可叠加购买多份组织授权，每份增加 10 名使用者名额。组织人数按有权访问的名单计算，与同时启动人数无关。换人前须收回原成员权限并清理其团队许可副本。共享范围不跨团队，也不包含转发第三方安装包或完整运行环境的权利。使用外部 AI 服务前须核对代码和数据的上传权限。
 
-The limit counts everyone with access, regardless of concurrent use. Revoke departing members’ access and remove their team copies before replacement. Sharing excludes other teams, third-party installers and complete runtime environments. Check permissions before uploading code or data to external AI services.
+Multiple team licences may be combined for the same registered team, with each licence adding 10 user seats. The limit counts everyone with access, regardless of concurrent use. Revoke departing members’ access and remove their team copies before replacement. Sharing excludes other teams, third-party installers and complete runtime environments. Check permissions before uploading code or data to external AI services.
 
 ### 获取桌面版 · Get Desktop
 
@@ -48,8 +48,8 @@ The limit counts everyone with access, regardless of concurrent use. Revoke depa
 
 Both options deliver the same package. Previous bundle owners should check their individual entitlement before purchasing again. Paying for someone else does not grant access.
 
-- [个人授权 · Individual · ¥199](https://mbd.pub/o/bread/YZaZlp5waQ==)
-- [组织授权 · Team · ¥1,999](https://mbd.pub/o/bread/YZaZlp9uZQ==)
+- [个人授权 · Individual · CNY 228](https://mbd.pub/o/bread/YZaZlp5waQ==)
+- [组织授权 · Team · CNY 1,999](https://mbd.pub/o/bread/YZaZlp9uZQ==)（每份最多 10 人，可叠加购买 / Up to 10 users per licence, multiple licences may be combined）
 
 [知乎技术文章与已授权组织名录 · Technical article and public team directory](https://zhuanlan.zhihu.com/p/2118304742870995180)。仅经同意列名，未列名的团队可凭订单私下核验。个人不列名。Only consenting teams are listed. Unlisted teams can verify privately using their orders. Individuals are not listed.
 
