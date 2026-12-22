@@ -44,4 +44,4 @@ Copyright (c) 2026 Genrong Xu.
 
 The MIT License in LICENSE-MIT.txt covers check.py, section_check.py, test_checks.py and test_section.py. The author's original data and documentation in this archive are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the author and report version, link the license and indicate changes. Third-party rights remain with their holders. AHS Desktop is separately licensed and is excluded.
 
-The [prior report identifier](https://doi.org/10.5281/zenodo.25383597) is provided for historical context. Cite this revision by title, author, year and version until a version-specific identifier is confirmed.
+When citing this verification companion, please reference [Methods Report v1.1.0](https://doi.org/10.5281/zenodo.25510373). The [original report (v1.0.0)](https://doi.org/10.5281/zenodo.25383597) remains available for historical reference. The [Concept DOI](https://doi.org/10.5281/zenodo.25383596) provides a persistent entry point to the latest published version and the complete version history.
