@@ -4,7 +4,7 @@
 
 ### 如何获取桌面版？
 
-[邮件联系 Genrong Xu](mailto:know634@foxmail.com)，附用途与目标格式。GitHub 压缩包提供指南和研究资料。[授权说明](../../LICENSING.md)区分商业应用、脚本与文档。
+先看[使用资格、购买入口和老订单核验](../../LICENSING.md)。两档均限学习、教学演示与非商业科研。即使不用 STEP，也要在订购和初始化前核对 CasADi / METIS 4.0 条件。GitHub 提供公开配套资料。
 
 ### Windows x64 如何启动？
 
@@ -25,7 +25,12 @@
 ~~~shell
 cd verification
 python check.py
-python -m unittest -v test_checks
+python section_check.py
+python -m unittest discover -v
 ~~~
 
-对照[推导](Derivations.md)与[记录说明](../../verification/README.md)。检查范围包括几何和已记录的截面计数，不运行求解器。
+[36 项测试](Verification.md)使用标准库，包含存档轮廓的净面积复算，不运行求解器。
+
+### 为什么 PDF 按钮是灰色的？
+
+改动参数会触发试算。橙色更新提示出现时，表格可能仍是上次的结果。请等待精算完成并检查警告。无需安装也能查看[计算书样例](Engineering-Reports.md)。

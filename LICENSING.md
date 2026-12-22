@@ -2,7 +2,7 @@
 
 Copyright © 2026 Genrong Xu. [Contact](mailto:know634@foxmail.com) · [English](README.md) · [中文](README.zh-CN.md)
 
-## AHS Desktop 1.0.1 · Windows x64
+## AHS Desktop 1.1.2 · Windows x64
 
 桌面程序和工程源码单独授权。本仓库仅提供产品说明及公开研究复核资料。以下为《AHS 软件许可协议 1.1》的选购摘要，具体权利以订购时确认的协议、订单或书面授权记录为准。既有订单沿用原约定。
 
@@ -25,7 +25,7 @@ Before purchase, redemption or download, [request both documents](mailto:know634
 | 使用者 / Users | 指定本人，可用多台设备 / One named user, multiple devices | 一个登记团队，最多 10 人 / One registered team, up to 10 members |
 | 遵守协议期间永久使用所购版本 / Perpetual use of the purchased version under the agreement | ✓ | ✓ |
 | 桌面程序、工程源码及部署说明 / Application, source and setup guide | ✓ | ✓ |
-| 免费获得作者发布的 1.0.x 缺陷修复 / Published 1.0.x bug fixes at no extra cost | ✓ | ✓ |
+| 已有 1.0 许可者免费获取已发布的 1.0.x 修复 / Published 1.0.x fixes included for 1.0 licence holders | ✓ | ✓ |
 | 授权范围内修改源码与 AI 辅助开发 / In-scope changes and AI-assisted development | ✓ | ✓ |
 | 论文发表、教学演示与非商业科研 / Publication, teaching demos and non-commercial research | ✓ | ✓ |
 | 团队内部共享 AHS 自有源码、修改版和工程 / Internal sharing of AHS-owned source, modifications and projects | — | ✓ |
@@ -33,6 +33,10 @@ Before purchase, redemption or download, [request both documents](mailto:know634
 | 组织登记与核验 / Team registration and verification | — | ✓ |
 | 企业研发、商业交付或收费服务 / Corporate R&D, commercial delivery or paid services | — | — |
 | 对外分发或转售软件及源码 / External distribution or resale of software or source | — | — |
+
+后续功能升级以原订单、协议或书面授权为准。Abaqus 需另行取得许可。
+
+Feature upgrades depend on the order, agreement or written authorization. Abaqus requires its own licence.
 
 组织人数按有权访问的名单计算，与同时启动人数无关。换人前须收回原成员权限并清理其团队许可副本。共享范围不跨团队，也不包含转发第三方安装包或完整运行环境的权利。使用外部 AI 服务前须核对代码和数据的上传权限。
 
@@ -51,13 +55,13 @@ Both options deliver the same package. Previous bundle owners should check their
 
 ## Verification scripts · 复核脚本
 
-The [MIT License](verification/LICENSE-MIT.txt) applies to [check.py](verification/check.py) and [test_checks.py](verification/test_checks.py). Keep the copyright and licence notices with copies.
+The [MIT License](verification/LICENSE-MIT.txt) applies to [check.py](verification/check.py), [section_check.py](verification/section_check.py), [test_checks.py](verification/test_checks.py) and [test_section.py](verification/test_section.py). Keep the copyright and licence notices with copies.
 
-两份复核脚本采用 MIT 许可。复制时保留版权和许可声明。
+四份复核脚本采用 MIT 许可。复制时保留版权和许可声明。
 
 ## Original documentation, illustrations and data · 原创文档、图件与数据
 
-Original materials by Genrong Xu in this repository are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the author, link the licence and indicate changes. Please cite the [methods report](https://doi.org/10.5281/zenodo.25383597) when using the research companion.
+Original materials by Genrong Xu in this repository are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the author, link the licence and indicate changes. Please cite the [methods report](https://doi.org/10.5281/zenodo.25510373) when using the research companion.
 
 仓库内 Genrong Xu 的原创文档、图件与数据采用 CC BY 4.0。请署名、链接许可并标明改动。使用配套研究资料时请引用方法报告。
 

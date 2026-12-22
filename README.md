@@ -1,139 +1,115 @@
 # Auxetic Honeycomb Studio
 
-[简体中文](README.zh-CN.md) · **Desktop 1.0.1** · Windows x64 · [38 cells](docs/en/Library38.md) · [Methods report](https://doi.org/10.5281/zenodo.25383597) · [Desktop licensing](LICENSING.md)
+[简体中文](README.zh-CN.md) · **Desktop 1.1.2** · Windows x64 · [Guides](#guides) · [Research](https://doi.org/10.5281/zenodo.25383596) · [Verification](docs/en/Verification.md) · [Get Desktop](LICENSING.md) · [Video](https://www.bilibili.com/video/BV1ChUJzYEbs/)
 
-**Design cellular structures for 3D printing and finite element simulation.**
+Design a cellular structure, measure its cross section and prepare a solid for 3D printing or a supported specimen for Abaqus/CAE.
 
-![AHS Desktop · 012 hexachiral lattice with a highlighted repeating unit](assets/cover.png)
+![AHS · Hexachiral centreline geometry becomes a finite solid with one ring highlighted](assets/cover.png)
 
-Change a ring radius or reshape a rib without redrawing the entire honeycomb. AHS Desktop helps you build an array, give its walls thickness and prepare a solid for slicing. For compression studies, carry a supported specimen and its platens into Abaqus/CAE model setup.
+**Start here** · [Browse 38 designs](docs/en/Library38.md) · [Open a calculation sheet](examples/reports/012_Properties_EN.pdf) · [Run the checks](docs/en/Verification.md)
 
-This repository provides illustrated guides and runnable research checks. The Windows application and its source are licensed separately. [Compare individual and team licences](LICENSING.md).
+This repository contains illustrated guides, sample reports and runnable research checks. The Windows application and its engineering source are [licensed separately](LICENSING.md).
 
-- **3D printing** · Start with a [library cell](docs/en/Cell-Studio.md) or draw a custom profile in [Geometry Editor](docs/en/Geometry-Editor.md). Use MakeWall on the canvas and [export STL or STEP](docs/en/Export-Formats.md). No Abaqus installation required.
-- **Simulation** · Send a supported Cell Studio specimen to [Simulation Studio](docs/en/Simulation-Studio.md). Review the material, contact, loads and mesh before generating an Abaqus/CAE script.
+## Choose a workflow
 
-## What can I take into my next tool?
+![Cell Studio prepares supported specimens for Simulation Studio. Both design workspaces support measurement and export.](assets/diagrams/workflow.svg)
 
-| Task | Reuse in AHS | Take away |
+- **01 [Cell Studio](docs/en/Cell-Studio.md)** · Adjust a parametric cell and inspect an array. Send a supported specimen with platens to 02.
+- **02 [Simulation Studio](docs/en/Simulation-Studio.md)** · Prepare a compression model or open a results CSV independently.
+- **03 [Geometry Editor](docs/en/Geometry-Editor.md)** · Replace ribs and shape a custom planar part. Both 01 and 03 support measurement and manufacturing. Custom editor geometry stays outside the 02 script workflow.
+
+## Library38 · From a tangent to a specimen
+
+[![Library38 · Eight families with 32 planar and six spatial geometries](assets/library.png)](docs/en/Library38.md)
+
+**Library38 v2.7.1** groups 60 presets under 38 IDs. Open the atlas for dimensions, reference drawings, source notes and script coverage. Geometry alone cannot establish a negative Poisson’s ratio.
+
+For [012 Hexachiral](docs/en/Library38.md#012), change a ring radius and watch both tangent contacts and the repeat spacing move. The legacy S1 example uses a 10 mm radius and 20 mm half-rib. Its first horizontal contact lies below the centreline. The cover illustrates complete links within a hexagonal patch.
+
+[![012 · Historical lower contact, tangent angle and basis vectors](assets/diagrams/basis012.svg)](docs/en/Derivations.md)
+
+## Inspect a section and take the calculations with you
+
+**012 · paper preset** · The first contact is above the centreline. Set r = 5, half-rib ℓ = 12.5, wall t = 1.5 and depth d = 25 mm. Choose a 3 × 3 array with half edges. In the properties window, switch from the cell to the array and select a row to inspect the equation, input values and units.
+
+![Desktop 1.1.2 · 012 finite array after calculation](assets/views/properties012-EN.png)
+
+The array has **38 holes**. Material fills **18.2668%** of its axis-aligned bounding box and **21.6179%** of a periodic window. Why do those values differ? Try a square grid where you can count every wall.
+
+![002 · Three material fractions for one pitch and wall thickness](assets/diagrams/square002.svg)
+
+**002 · 20 mm pitch, 1 mm wall.** The isolated frame gives 80/441, the periodic window 39/400 and the finite 2 × 2 patch 237/1681. Both numbers in each ratio are areas in mm². [Work through the three boundaries](docs/en/Physical-Properties.md).
+
+### A4 reports · English and Chinese
+
+[![Actual pages from the 012 calculation sheet and 033 summary](assets/reports/preview-EN.png)](docs/en/Engineering-Reports.md)
+
+| [Sample reports](docs/en/Engineering-Reports.md) | English | 简体中文 |
 |---|---|---|
-| Change dimensions | Cell rules, construction steps and repeat vectors | Editable `.auxjson` project |
-| Prepare a part | Repeat the profile, set wall width and extrusion depth | DXF / SVG contours, STEP solid or STL mesh |
-| Set up compression | Start from a supported specimen and review seven modules | Abaqus/CAE Python script |
-| Compare runs | Read paired histories or an independent XY series | CSV workflow, figures and PDF |
+| 012 · Hexachiral · 3 × 3 | [8 pages](examples/reports/012_Properties_EN.pdf) | [详细版 8 页](examples/reports/012_Properties_ZH.pdf) |
+| 033 · Simple cubic · single cell | [2 pages](examples/reports/033_Summary_EN.pdf) | [摘要版 2 页](examples/reports/033_Summary_ZH.pdf) |
 
-## Pick a starting shape
+## Reshape a rib and prepare a solid
 
-[![Library38 · eight groups, IDs 001–038](assets/library.png)](docs/en/Library38.md)
+In [006](docs/en/Geometry-Editor.md) replace a straight rib with one sine cycle, match the opposite edge and repeat the edited unit 3 × 3. Select the wire for its length and bounds. Draw an editable AABB, OBB or convex hull when you need real construction lines. New groups participate in MakeWall.
 
-**38 constructions · 8 families · 60 presets.** Start with a square grid as a reference, compare three kinds of chiral connections or inspect a spatial truss. Open the [illustrated catalogue](docs/en/Library38.md) for individual drawings, inputs, source links and script coverage. A catalogue entry describes geometry. Its mechanical response depends on the specimen and loading.
+![006 · One drawing from wire through MakeWall to a solid](assets/makewall.png)
 
-## Cell Studio · Follow the geometry of a ring and its six ribs
+The MakeWall summary covers the drawing. The properties window can isolate a selection and try thickness, depth and density without changing the model. Wait for the update notice to clear before reading new results.
 
-**012 / Hexachiral** · Set the centreline radius to 10 mm and half a rib to 20 mm. The full rib spans 40 mm. The centre spacing is 44.72136 mm. Try a radius of 15 mm with the same rib and the spacing becomes 50 mm. The two layouts now have different footprints even at the same cell count.
+![Edited 006 section with nine holes, centroid and axes](assets/diagrams/section006.svg)
 
-![012 · Cell Studio](assets/views/s1.png)
+At t = 1.2 mm and d = 10 mm, one region contains nine holes. Net area is **780.450871 mm²** and the total contour length is **1269.731092 mm** before allowances and tool travel. The centroid is (25, 30) mm and the major principal axis is at −52.20256°. Extruding the section gives **7804.508709 mm³**.
 
-[Build the specimen in Cell Studio](docs/en/Cell-Studio.md) · [Derive the tangent points and periods](docs/en/Derivations.md)
+[Choose an export format](docs/en/Export-Formats.md) · DXF for CAD paths, SVG for vector drawings, STEP for solid CAD and STL for slicing. The [033 read-back comparison](docs/en/Verification.md) shows how mesh resolution affects measured volume.
 
-## Geometry Editor · Draw a variation without rebuilding the cell
+## Prepare a compression model in Abaqus/CAE
 
-**006 / Re-entrant hexagon** · In Geometry Editor, select a straight rib and preview an arc, parabola, catenary or sine wave between its endpoints. Here both repeating edges receive the same 2 mm wave before the cell is copied.
+**005 · Double Arrowhead, 12 × 8.** Return to Cell Studio for a supported specimen. Review part, [material and section](docs/en/Material-Library.md), assembly, step, interaction, load and mesh. The Pre script covers 49 of 60 presets. Four ideal-hinge and seven spatial-strut presets need separate modelling choices.
 
-![006 · straight edges, matched waves and nine repeats](assets/wave.png)
+![005 · Material configuration in Simulation Studio 1.1.2](assets/views/simulation005-EN.png)
 
-## MakeWall · From sketch to 3D printing
+**Archived model · AHS 1.0 workflow, Abaqus/CAE 2026.** The saved model contains 135,360 specimen elements and 612 per platen, **136,584** in total. The record ends at model creation and saving. Data check, job submission and response validation remain separate steps. Abaqus requires its own licence.
 
-Try two wall thicknesses on the same array. Keep the centreline sketch, change the wall thickness and run **MakeWall** again. AHS builds the wall section across the array, so you can inspect the joints and openings without offsetting and trimming each rib by hand.
+![005 model saved in Abaqus/CAE 2026](assets/views/cae.png)
 
-![006 geometry illustration showing the wire array, wall section with nine openings and extruded solid](assets/makewall.png)
+**Separate synthetic example · 2 × 2.** [Practise importing a CSV](docs/en/Simulation-Studio.md) and comparing force signs and work. The curves use synthetic data and have no connection to a solution of the 12 × 8 model.
 
-*Geometry illustration based on the 006 desktop example. The 3 × 3 array has a 1.2 mm wall and a 10 mm extrusion depth.*
+## AI for Science
 
-1. **Inspect the section.** This example has one continuous region and nine openings. After changing the thickness, check the narrowest opening and the joints.
-2. **Choose the output.** Export the solid as **STL** for slicing or **STEP** for further CAD work. Choose **DXF** or **SVG** for 2D profiles.
-3. **Preview the layers.** Import the STL in millimetres. Check overall dimensions, wall paths and gaps against your printer and material before printing.
+Can an assistant reproduce a double arrowhead without inventing coordinates? [Try 005 and 010](docs/en/AI-assisted-Development.md) with the licensed project constructors, then verify the horizontal pitch and arc tangencies. Daily use requires no language model.
 
-Save the editable project to try another thickness later. Custom canvas geometry follows this manufacturing workflow independently of the compression module.
+<a id="guides"></a>
 
-[Try the edge replacement](docs/en/Geometry-Editor.md) · [Choose DXF, SVG, STEP or STL](docs/en/Export-Formats.md)
+## Guides and examples
 
-## Simulation Studio · Prepare a compression model in Abaqus/CAE
+| Task | Guides |
+|---|---|
+| Build | [Library38](docs/en/Library38.md) · [Construction notes](docs/en/Derivations.md) · [Cell Studio](docs/en/Cell-Studio.md) |
+| Measure | [Physical properties](docs/en/Physical-Properties.md) · [Engineering reports](docs/en/Engineering-Reports.md) |
+| Manufacture | [Geometry Editor](docs/en/Geometry-Editor.md) · [Exchange formats](docs/en/Export-Formats.md) |
+| Simulate | [Simulation Studio](docs/en/Simulation-Studio.md) · [Material Library](docs/en/Material-Library.md) |
+| Reproduce | [Verification](docs/en/Verification.md) · [AI-assisted development](docs/en/AI-assisted-Development.md) · [FAQ](docs/en/FAQ.md) |
 
-**005 / Double Arrowhead** · This separate example starts in Cell Studio. A 12 × 8 specimen arrives in Simulation Studio with its platens. Choose a material card, check the loading direction and review the mesh before exporting Python.
+## Reproduce the research examples
 
-![005 · AHS material card and prepared 12 × 8 specimen](assets/views/property.png)
-
-Run the script in Abaqus/CAE 2026. The saved example contains **135,360 specimen elements** and **612 per platen**. You can inspect the assembly and revise the model before submitting a job.
-
-![005 · generated model in Abaqus/CAE 2026](assets/views/cae.png)
-
-**49 of 60 presets** support script generation. The example above ends at model creation. After your own run, use its paired Post script to extract CSV histories, plot force and displacement, review energy and export a PDF. The guide uses a **separate synthetic 2 × 2 dataset** to show the plotting tools.
-
-[Seven modules and results](docs/en/Simulation-Studio.md) · [Explore seven titanium tables](docs/en/Material-Library.md)
-
-## Getting AHS Desktop
-
-[Compare licences and get Desktop](LICENSING.md) · [Demo and public team directory (Chinese)](https://zhuanlan.zhihu.com/p/2118304742870995180)
-
-[know634@foxmail.com](mailto:know634@foxmail.com) · [Installation, compatibility and licensing FAQ](docs/en/FAQ.md)
-
-On Windows x64, extract the release to its permanent folder. Initialize online once, then launch locally. If you move or rename the folder or a parent, extract a fresh copy and initialize again. Obtain Abaqus/CAE 2026 separately to run the modelling scripts. You can explore the geometry, export parts and read CSV files without it.
-
-## Research companion
-
-[Read the methods report](https://doi.org/10.5281/zenodo.25383597) · [Verification files](verification/README.md) · Python 3.10+ · 19 tests
-
-<details>
-<summary>Why can a shared edge match at both ends and still miss by 2 mm? Open the experiment and V1–V4 commands.</summary>
-
-**Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures**
-
-A designer replaces one straight wall of a periodic honeycomb with a sine wave. The endpoints stay put. At the midpoint, even the old straight edge still coincides with the new curve. What happens between those three locations?
-
-![At equal fractions of arc length the unmatched seam has two peaks. The adjacent graph compares segmentation errors.](figures/seam.png)
-
-For this 30 mm edge the wave and its chord disagree by **2.000 mm** at one quarter and three quarters of the total path length. Matching copies agree to numerical precision on all three tested grids. The smaller graph on the right asks a different question. It compares each sampled wave with a finer 8,192-segment reference.
-
-## Repeat the calculation
-
-From this directory, use Python 3.10 or newer with the standard library.
+The [companion 1.1.0](verification/README.md) includes [120 records](verification/inputs/matrix.csv) for 38 geometries and 60 presets. Each preset pairs a unit with an array. Run **36 tests** offline from the repository root with Python 3.10+ and its standard library.
 
 ~~~shell
 cd verification
 python check.py
-python -m unittest -v test_checks
+python section_check.py
+python -m unittest discover -v
 ~~~
 
-The checker reads fixed coordinates, writes JSON to the terminal and exits with an error if a required comparison fails. The optional `--save` flag replaces `results/check.json`. Compare residuals with the tolerances in `inputs/plan.json`. Floating-point roundoff and its peak location can vary.
+[What V1–V10 establish](docs/en/Verification.md) · The archived README preserves its earlier citation note. Use the published DOI below for this revision.
 
-| Check | What the companion reproduces |
-|---|---|
-| V1 | Predict the hexachiral contacts, bearing and periods independently from radius and half-length. |
-| V2 | Check endpoint positions in six paths, the circular radius and the interior positions of two truncated waves. |
-| V3 | Align three seam pairs, sample normalized arc length and introduce a straight neighbour as a negative control. |
-| V4 | Inspect recorded array translations and section counts. Rebuilding the wall union requires the editor. |
+Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures*. [Methods report v1.1.0](https://doi.org/10.5281/zenodo.25510373) · [CITATION.cff](CITATION.cff)
 
-![Two rings with a signed common tangent and half-ligament construction.](figures/hexachiral.png)
+## Access and contact
 
-For the pictured case, the radius is 10 mm and the half-ligament is 20 mm. The two centres are 44.721360 mm apart. The displayed construction angle and the member bearing use different references.
+[Compare licences and get Desktop](LICENSING.md) · [Technical article and team directory](https://zhuanlan.zhihu.com/p/2118304742870995180) · [AHS 1.0 walkthrough](https://www.bilibili.com/video/BV1ChUJzYEbs/) · [Changelog](CHANGELOG.md)
 
-## Files and interpretation
+Both Desktop licences cover study, teaching demonstrations and non-commercial research. Check third-party eligibility before ordering. The [four public checks and tests](verification/LICENSE-MIT.txt) use MIT. Original guides, figures and data use CC BY 4.0. Third-party rights remain with their holders.
 
-The [companion guide](verification/README.md) explains units and outputs. The [catalogue](verification/results/catalogue.csv) covers eight engineering groups and 38 IDs. It records the first preset and the basis of the construction. An ID alone says nothing about measured Poisson ratio.
-
-The desktop application, its regression corpus and Abaqus are separately distributed. This companion contains no solver database. The 12 × 8 preprocessing record ends at a model save. The distinct 2 × 2 example in the paper uses synthetic histories. Neither establishes a validated mechanical response.
-
-</details>
-
-## Citation
-
-Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures*. Methods report, version 1.0.0. [https://doi.org/10.5281/zenodo.25383597](https://doi.org/10.5281/zenodo.25383597)
-
-[Citation file](CITATION.cff) · [Author profile](https://github.com/know634) · [ORCID: 0009-0001-5149-4499](https://orcid.org/0009-0001-5149-4499) · [know634@foxmail.com](mailto:know634@foxmail.com)
-
-## Licensing
-
-The [MIT License](verification/LICENSE-MIT.txt) covers the two Python scripts. Original documentation, figures and data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain their respective terms.
-
-[Licensing details](LICENSING.md) · [Changelog](CHANGELOG.md)
+[Genrong Xu](https://github.com/know634) · [ORCID 0009-0001-5149-4499](https://orcid.org/0009-0001-5149-4499) · [know634@foxmail.com](mailto:know634@foxmail.com)

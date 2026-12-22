@@ -4,7 +4,9 @@
 
 在桌面版打开 `CAE-005-qs.auxjson` 查看 12 × 8 示例。改型时在 [01](Cell-Studio.md) 制备受支持试件并重新发送。60 套预设中 49 套可生成脚本，4 套理想铰和 7 套空间杆系尚需单独建模。[按编号查范围](Library38.md)。
 
-![005 · 12 × 8 · Property](../../assets/views/property.png)
+![005 双箭头阵列 · Desktop 1.1.2](../../assets/views/simulation005-ZH.png)
+
+上图为 1.1.2 实际界面。可与 [1.0 存档平面视图](../../assets/views/property.png)核对阵列数量。
 
 ## 导出前逐项确认
 
@@ -20,6 +22,8 @@
 
 导出 Pre，在 Abaqus/CAE 2026 中运行。保留原脚本和模型。已记录示例到模型保存为止，共 135,360 + 612 + 612 = **136,584 个单元**。检查网格、约束和初始接触，执行数据检查，再自行提交作业。研究敏感性时至少对比两种网格尺度和加载速率。
 
+1.0 历史实机记录，见 V6。下图记录建模与保存，未验证求解。[证据范围](Verification.md)
+
 ![005 · Abaqus/CAE](../../assets/views/cae.png)
 
 从原 Pre 生成 Post，在 Abaqus 运行 Post 并选择配对 ODB。将 CSV 导入 **08 结果**。分别确认作业、分析步、参考点、时间覆盖和完成状态，抽取几组原值与 ODB 对读。两列 XY 文件也能直接绘图，不自动推断尺寸或单位。
@@ -28,6 +32,8 @@
 
 ## 2 × 2 合成示例 · 仅演示后处理
 
-![Synthetic data · no solver evidence](../../assets/views/synthetic.png)
+下图为 Desktop 1.0 的绘图演示。
+
+![合成数据演示，不含求解结果](../../assets/views/synthetic.png)
 
 打开 `Synthetic_Results.csv`。驱动功约 6.500 J，全局外功增量仅 0.001 J。可用这组差异练习核对力的符号、单位、外功来源和共同时间区间。准静态研究还需结合变形、速率敏感性检查试件动能和内能。可输出 PNG、SVG、PDF 或生成 A4 报告。

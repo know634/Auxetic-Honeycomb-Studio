@@ -23,10 +23,14 @@ $$
 Since u · n = r/h, (B − A) · n = 0. Reversing the sign of J mirrors the tangent. Rotate u in 60° steps for all six neighbours.
 
 $$
-T_1=(D,0),\qquad T_2=(docs/en/2,\sqrt{3}D/2).
+T_1=(D,0),\qquad T_2=(D/2,\sqrt{3}D/2).
 $$
 
+![012 lower contact, tangent angle and lattice vectors](../../assets/diagrams/basis012.svg)
+
 For r = 10, ℓ = 20 mm and u = (1, 0), A ≈ (4.47214, −8.94427) mm and T₂ ≈ (22.36068, 38.72983) mm. The bearing relative to u is arctan(r/ℓ) = 26.565°. The panel uses its own reference θ = arctan(ℓ/r) − 30° = 33.435°.
+
+The lower contact above belongs to the legacy example. For the upper contact in the [paper preset](Engineering-Reports.md), change the sign of the term in J. See [section integrals](Physical-Properties.md) for the next step.
 
 ## 006 · fixed endpoints
 
@@ -46,6 +50,10 @@ Subtract the initial ordinate, rotate by −atan2(d,W) relative to the chord and
 | 30 | 2 | 0 → 0.75 | −2 | 39.91101 | +3.823° |
 
 Align directions and translations before comparing equal fractions of arc length. The full wave and chord coincide at the ends and halfway yet differ by 2 mm at a quarter period. Try [V2 and V3](../../verification/README.md) or [edit a cell](Geometry-Editor.md).
+
+![V3 · Seam residual and sampling resolution](../../figures/seam.png)
+
+A straight neighbour and a matched wave share endpoints. Check the interior at equal arc-length fractions, then refine the sampling. The 8192-segment curve is a numerical reference.
 
 ## 001–038 · construction index
 

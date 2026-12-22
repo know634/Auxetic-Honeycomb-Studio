@@ -4,7 +4,7 @@
 
 ### How do I get the application?
 
-[Email Genrong Xu](mailto:know634@foxmail.com) with your intended workflow and target format. The GitHub archive contains guides and research materials. [Licensing](../../LICENSING.md) distinguishes the commercial application, scripts and documentation.
+Start with [eligibility, purchase links and existing-order checks](../../LICENSING.md). Both options cover study, teaching demonstrations and non-commercial research. Verify CasADi / METIS 4.0 eligibility before ordering or initializing, even if you skip STEP. GitHub provides the public companion only.
 
 ### How do I start on Windows x64?
 
@@ -25,7 +25,12 @@ From the repository root with Python 3.10+ and the standard library, run the fol
 ~~~shell
 cd verification
 python check.py
-python -m unittest -v test_checks
+python section_check.py
+python -m unittest discover -v
 ~~~
 
-Compare [the derivations](Derivations.md) with the [recorded observations](../../verification/README.md). The checks cover geometry and stored section counts. They do not run a solver.
+The [36 tests](Verification.md) use the standard library. They include a net-area calculation from stored boundaries. Solver execution is outside their scope.
+
+### Why is PDF disabled?
+
+Input changes start a trial. An orange update message means the table may still show the previous result. Wait for the final values and check for warnings. For a comparison without installation, download a [sample sheet](Engineering-Reports.md).

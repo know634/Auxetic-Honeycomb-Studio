@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the methods report when using this verification companion."
 type: software
 title: "Auxetic Honeycomb Studio companion geometry checks"
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: Xu
     given-names: Genrong
@@ -15,5 +15,5 @@ preferred-citation:
       given-names: Genrong
       orcid: "https://orcid.org/0009-0001-5149-4499"
   year: 2026
-  version: "1.0.0"
-  doi: "10.5281/zenodo.25383597"
+  version: "1.1.0"
+  doi: "10.5281/zenodo.25510373"

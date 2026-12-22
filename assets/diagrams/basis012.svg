@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="352" viewBox="0 0 1080 352"><title>012 • lower tangent and lattice basis</title><rect width="1080" height="352" fill="#f8fbfb"/>
+<circle cx="135" cy="176" r="92" stroke="#006d69" stroke-width="4" fill="none"/>
+<circle cx="546.4365078599612" cy="176" r="92" stroke="#006d69" stroke-width="4" fill="none"/>
+<path d="M135.000,176.000 546.437,176.000" stroke="#415f70" stroke-width="1.8" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M176.144,258.287 135.000,176.000" stroke="#102f40" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M505.293,93.713 546.437,176.000" stroke="#102f40" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M176.144,258.287 505.293,93.713" stroke="#ad500a" stroke-width="5" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M169.144,244.287 183.144,237.287 190.144,251.287" stroke="#102f40" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="135" cy="176" r="4" stroke="#102f40" stroke-width="3" fill="#102f40"/>
+<text x="112" y="166" fill="#102f40" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">O</text>
+<circle cx="546.4365078599612" cy="176" r="4" stroke="#102f40" stroke-width="3" fill="#102f40"/>
+<text x="560.4365078599612" y="204" fill="#102f40" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">O′</text>
+<circle cx="176.14365078599613" cy="258.28730157199226" r="4" stroke="#102f40" stroke-width="3" fill="#102f40"/>
+<text x="171.14365078599613" y="295.28730157199226" fill="#102f40" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">A</text>
+<circle cx="505.29285707396514" cy="93.71269842800774" r="4" stroke="#102f40" stroke-width="3" fill="#102f40"/>
+<text x="498.29285707396514" y="78.71269842800774" fill="#102f40" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">B</text>
+<circle cx="340.7182539299806" cy="176" r="4" stroke="#102f40" stroke-width="3" fill="#102f40"/>
+<text x="318.7182539299806" y="164" fill="#102f40" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">M</text>
+<text x="128" y="232" fill="#006d69" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="26">r</text>
+<text x="264" y="242" fill="#ad500a" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="28">ℓ</text>
+<path d="M399.7182539299806 176a59 59 0 0 0 -6.23 -26.39" stroke="#3762a1" stroke-width="2.4" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="355" y="108" fill="#3762a1" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="22">26.565°</text>
+<path d="M684 30v292" stroke="#d8e8e9" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="750" cy="273" r="36" stroke="#006d69" stroke-width="2.8" fill="none"/>
+<circle cx="980" cy="273" r="36" stroke="#006d69" stroke-width="2.8" fill="none"/>
+<circle cx="865" cy="73.81415712957912" r="36" stroke="#006d69" stroke-width="2.8" fill="none"/>
+<path d="M865.000,73.814 865.000,273.000 980.000,273.000" stroke="#415f70" stroke-width="1.7" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M750.000,273.000 980.000,273.000" stroke="#3762a1" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M968.294,267.345 967.000,273.000 968.294,278.655 980.000,273.000Z" stroke="#3762a1" stroke-width="2" fill="#3762a1" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M750.000,273.000 865.000,73.814" stroke="#ad500a" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M854.250,81.124 858.500,85.072 864.044,86.779 865.000,73.814Z" stroke="#ad500a" stroke-width="2" fill="#ad500a" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="805" y="318" fill="#102f40" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">D/2</text>
+<text x="790" y="161" fill="#ad500a" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="700" font-size="29">T₂</text>
+<text x="919" y="259" fill="#3762a1" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="700" font-size="29">T₁</text>
+<text x="960" y="174" fill="#415f70" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="25">√3 D/2</text>
+</svg>

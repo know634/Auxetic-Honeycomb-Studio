@@ -109,6 +109,8 @@ def check():
  test(all(m[:4]==[1,0,0,1] for m in s['placements']),'V4 linear transform')
  test(s['regions']==1 and s['holes']==9 and s['valid'] and s['groups']==9,'V4 recorded topology')
  test(sorted(m[4:] for m in s['placements'])==sorted([25*i,10*i+20*j] for i in range(3) for j in range(3)),'V4 placement')
+ from section_check import checked_area
+ checked_area(s,load('section006.json'))
  out['V4_record_check_only']={k:s[k] for k in ('regions','holes','area','valid')}
  rho=4.42*1000*1e-12
  test(isclose(rho*1e9,4.42,rel_tol=1e-12),'density')

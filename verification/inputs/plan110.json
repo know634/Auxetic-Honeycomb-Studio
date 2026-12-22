@@ -1,0 +1,11 @@
+{
+  "protocol": "Desktop 1.1.2 extension. Freeze before new control runs. Length in mm.",
+  "area_abs": 1e-8, "length_abs": 1e-8, "moment_abs": 1e-6, "rel": 1e-10,
+  "fraction_abs": 1e-9, "printed_abs": 0.00000051, "printed_rel": 6e-9,
+  "annulus_n":[32,64,128,256,512], "annulus_radii":[10,7],
+  "square_counts":[1,2,4,8,16], "domain_origins":[[0,0],[3.25,9.75],[-1.125,0.375],[10,10]],
+  "moves":[[0,113,-72],[23,0,0],[90,-14,31],[-47,1000,-400]],
+  "STL_relative": 0.00002, "STEP_relative": 0.000002,
+  "spatial_STEP": "Different surface definition. Quantify the difference without imposing equivalence.",
+  "compare": "max(absolute floor, relative tolerance times larger magnitude). Annulus errors against ideal circle must decrease, polygon values tested against regular polygon identities."
+}

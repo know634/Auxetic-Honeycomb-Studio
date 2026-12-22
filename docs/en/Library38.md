@@ -10,6 +10,10 @@
 
 The 60 presets include 49 with Pre generation, 4 ideal hinges and 7 spatial strut cases without it. The count refers to [script generation](Simulation-Studio.md). [First-preset data](../../verification/results/catalogue.csv) use mm, degrees, ratios and counts.
 
+[Reference grids](#001) · [Re-entrant cells](#005) · [Connected stars](#007) · [Chiral networks](#010) · [Curved ribs](#018) · [Rotating units](#022) · [Reinforced and compound cells](#026) · [Spatial lattices](#033)
+
+[Check both scopes for every preset](Verification.md) · [Construction notes](Derivations.md)
+
 ## 1 · Reference grids
 
 <a id="001"></a>

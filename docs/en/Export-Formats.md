@@ -2,6 +2,10 @@
 
 # Choose an exchange format
 
+![Schematic examples of four exchange representations](../../assets/diagrams/formats.svg)
+
+These sketches illustrate representation types. For measured read-back differences see [033 and V10](Verification.md).
+
 Keep the `.auxjson` project for future edits. In **01** choose a cell, array or prepared specimen. The specimen uses its assembly datum. In **03**, inspect the edited wire, then use MakeWall for section and solid output. All design lengths use millimetres.
 
 - **DXF · CAD** — Choose wire for centreline editing or closed boundaries for cutting. Check the imported scale, inner loops and duplicate edges.

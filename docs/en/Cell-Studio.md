@@ -2,7 +2,7 @@
 
 # Cell Studio · from ring to specimen
 
-Open `012-hexachiral.auxjson` in Desktop and save a copy. Use r = 10, ℓ = 20, wall t = 0.5 and depth = 30 mm. The atlas uses first presets, so dimensions there may differ.
+Open `012-hexachiral.auxjson` and save a copy. It starts in **paper**. To reproduce the historical S1 view below, switch to **legacy / 046** with r = 10, half-rib ℓ = 20, wall t = 0.5 and depth 30 mm. The first contact for a horizontal repeat lies below the centreline.
 
 ![012 · A1–M0](../../assets/views/s1.png)
 
@@ -23,3 +23,11 @@ Open `012-hexachiral.auxjson` in Desktop and save a copy. Use r = 10, ℓ = 20, 
 The contacts and row spacing update with r. Check the new footprint against your fixture. Changing t alone preserves the wire but may close small holes.
 
 Send the supported assembly to [Simulation Studio](Simulation-Studio.md). A successful send replaces the single active snapshot, so save the previous project first. For manufacturing use [geometry export](Export-Formats.md). Try `008-pruned.auxjson` for free ends or `034-bcc.auxjson` for a spatial ISO view.
+
+## Inspect the finite boundary
+
+Return to **paper**. Set r = 5, ℓ = 12.5, t = 1.5 and depth = 25 mm. The horizontal repeat starts at the upper contact. Set 3 × 3 and half edges. On the **Finite array** toolbar open the properties window. Switch between the current cell and its array above the preview. For 001–032 the inspector shows a section. Its solid metrics use the extrusion depth. For 033–038 compare Wire and Solid, overlay the wire and rotate about Z in ISO. XY, XZ and YZ are fixed projections. The array excludes platen gaps, platens and end trimming. The inspector does not import material from Simulation Studio.
+
+![012 · paper array, principal moments and contour overlay](../../assets/views/properties012-EN.png)
+
+Compare the [calculation sheet](Engineering-Reports.md) with the [reference window](Physical-Properties.md). The 3 × 3 sheet and the 2 × 2 regression row have different boundaries.

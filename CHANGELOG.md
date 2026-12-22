@@ -1,5 +1,17 @@
 # Changelog · 更新记录
 
+## 2026-12-22 · Desktop 1.1.2 and research companion 1.1.0
+
+- **Desktop 1.1.2** · Trial controls stay responsive while the final calculation runs. Report output waits for the final values. The editor adds thickness and depth sliders. Tables and numeric labels use revised typography.
+- **Desktop 1.1.1** · Revised property views, legends and panel resizing. The editor can draw AABB, OBB and convex hull outlines as editable groups.
+- **Desktop 1.1.0** · Added geometric properties for cells, arrays and editor geometry, principal axes, reference windows and printable calculation sheets.
+- **Research 1.1.0** · [Revised report](https://doi.org/10.5281/zenodo.25510373), archived boundaries, V4 area integration, V7–V10, paired matrix and 36 public tests. Library38 remains at 2.7.1.
+- **Repository** · New cover, bilingual workflows, four PDF samples and diagrams. Corrected the horizontal component of the second 012 period to D/2 in both guides. This documentation update contains no Desktop distribution.
+
+桌面版 1.1.0 加入单胞、阵列和画板的几何表征、主轴、参考域与计算书。1.1.1 调整属性视图、图例和分栏，新增 AABB、OBB、凸包线组。1.1.2 优化试算响应、滑条和数字排版，精算完成后才可输出计算书。
+
+研究报告与公开复核包更新至 1.1.0，补充 V4 轮廓面积复算、V7–V10 和配对矩阵，共 36 项公开测试。Library38 保持 2.7.1。仓库更新双语首页、专题、工程图和四份 PDF 样例，修正双语推导页中 012 的第二周期向量横坐标 D/2。此次仅更新仓库资料。
+
 ## 2026-12-21 · Desktop licensing guide · 桌面版授权说明
 
 - Added a [Desktop 1.0.1 licence comparison](LICENSING.md), eligibility notes, purchase links and the public team directory link. Research materials and their licences are unchanged.
