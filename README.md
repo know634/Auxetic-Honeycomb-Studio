@@ -1,18 +1,25 @@
 # Auxetic Honeycomb Studio
 
-[简体中文](README.zh-CN.md) · **Desktop 1.1.2** · Windows x64 · [Guides](#guides) · [Research](https://doi.org/10.5281/zenodo.25383596) · [Verification](docs/en/Verification.md) · [Get Desktop](LICENSING.md) · [Video](https://www.bilibili.com/video/BV1ChUJzYEbs/)
+[简体中文](README.zh-CN.md) · **Desktop 1.1.4** · Windows x64 · Library38 2.7.1 · Research companion 1.1.0
 
-Design a cellular structure, measure its cross section and prepare a solid for 3D printing or a supported specimen for Abaqus/CAE.
+**Dedicated to mechanical metamaterials.** Design cellular architectures, characterize their geometry, prepare specimens and connect to your existing CAD, manufacturing and Abaqus/CAE workflows.
+
+AHS is an *attached industrial software* application: a specialized companion, not a replacement for CAD, CAE or slicers. Breadth across the research workflow comes first; depth grows step by step.
 
 ![AHS · Hexachiral centreline geometry becomes a finite solid with one ring highlighted](assets/cover.png)
 
-**Start here** · [Browse 38 designs](docs/en/Library38.md) · [Open a calculation sheet](examples/reports/012_Properties_EN.pdf) · [Run the checks](docs/en/Verification.md)
+| Start here | Direct access |
+|---|---|
+| **Get Desktop** | [Eligibility, licences and access](LICENSING.md) · [1.0 video walkthrough](https://www.bilibili.com/video/BV1ChUJzYEbs/) |
+| **Explore the software** | [38-design atlas](docs/en/Library38.md) · [Guides](#guides) · [Desktop 1.1.4 highlights](#desktop-highlights) |
+| **Research** | [Methods report v1.1.0](https://doi.org/10.5281/zenodo.25510373) · [All versions DOI](https://doi.org/10.5281/zenodo.25383596) · [Public verification](docs/en/Verification.md) |
+| **Inspect actual outputs** | [A4 calculation sheets](docs/en/Engineering-Reports.md) · [Editable project, SVG and DXF](examples/geometry-editor/README.md) · [Changelog](CHANGELOG.md) |
 
 This repository contains illustrated guides, sample reports and runnable research checks. The Windows application and its engineering source are [licensed separately](LICENSING.md).
 
-## Choose a workflow
+## One research domain · three workspaces
 
-![Cell Studio prepares supported specimens for Simulation Studio. Both design workspaces support measurement and export.](assets/diagrams/workflow.svg)
+![Cell Studio prepares supported specimens for Simulation Studio. Both design workspaces support measurement and export.](assets/diagrams/research-workflow.svg)
 
 - **01 [Cell Studio](docs/en/Cell-Studio.md)** · Adjust a parametric cell and inspect an array. Send a supported specimen with platens to 02.
 - **02 [Simulation Studio](docs/en/Simulation-Studio.md)** · Prepare a compression model or open a results CSV independently.
@@ -49,19 +56,56 @@ The array has **38 holes**. Material fills **18.2668%** of its axis-aligned boun
 | 012 · Hexachiral · 3 × 3 | [8 pages](examples/reports/012_Properties_EN.pdf) | [详细版 8 页](examples/reports/012_Properties_ZH.pdf) |
 | 033 · Simple cubic · single cell | [2 pages](examples/reports/033_Summary_EN.pdf) | [摘要版 2 页](examples/reports/033_Summary_ZH.pdf) |
 
+<a id="desktop-highlights"></a>
+
+## Desktop 1.1.4 · Design graded cellular architectures
+
+### Super Array — vary the architecture without redrawing each cell
+
+[![Code-drawn illustration of linear, polar and UV arrays with differing rib widths](assets/diagrams/super-array.svg)](docs/en/Geometry-Editor.md#super-array)
+
+Linear and polar arrays use instance multipliers; UV arrays combine independent row and column multipliers or accept an explicit matrix. Use these to prepare geometric design variants with controlled thickness gradients, compared independently in later tests or simulations. Linear and orthogonal UV spacing can adapt to the actual section projection; touching projected envelopes does not guarantee material connectivity.
+
+### Hierarchical rib thickness — one model from a rib to an array
+
+[![Worked hierarchy: 2 mm atom, 1.5 local multiplier, instance multipliers 0.5/1/1.5 and parent factor 2 give 3/6/9 mm](assets/diagrams/rib-hierarchy.svg)](docs/en/Geometry-Editor.md#rib-thickness)
+
+Only an atomic rib has an absolute thickness; every applicable hierarchy level has its own dimensionless multiplier. Effective width is the absolute thickness times all multipliers along its path. No inherited global thickness. Edit a rib, an instance or the entire array without rescaling its skeleton. This supports separately controlled geometrical variables in graded cellular structures; it does not predict effective material properties by itself.
+
+[![Desktop 1.1.4 · selected array group, independent multiplier and nine AABB snap points](assets/views/editor114/group.png)](examples/geometry-editor/README.md)
+
+### Real section boundaries — measure the material, not just the wire
+
+![Code-drawn V-rib example: thicker material extends beyond the unchanged skeleton box](assets/diagrams/section-boundary.svg)
+
+The skeleton AABB supports positioning and nine-point snapping. The section AABB follows the final material including projecting corners. Convex hull area, perimeter and fill fraction complement AABB, OBB, centroid and inertia axes for comparing finite specimens. Which reference is appropriate depends on the research question. [Read the definitions](docs/en/Physical-Properties.md#section-envelopes).
+
+### Analysis drawings that continue into CAD and publication
+
+[![Actual 1.1.4 analytical section export, with independently selectable envelopes and axes](assets/views/editor114/svg-preview.png)](examples/geometry-editor/GE-114-section.svg)
+
+| Actual Desktop 1.1.4 example | Reuse |
+|---|---|
+| [Editable graded UV project](examples/geometry-editor/GE-114-super-array.auxjson) | Open in Geometry Editor 1.1.4; adjust a rib or instance independently. |
+| [Analysis SVG](examples/geometry-editor/GE-114-section.svg) | Vector section, selected overlays and editable labels for research figures. |
+| [Analysis DXF](examples/geometry-editor/GE-114-section.dxf) | 1:1 mm world coordinates; closed section loops, named analysis layers and native centre POINT entities for CAD editing. |
+| [Example notes and screenshots](examples/geometry-editor/README.md) | Actual outputs, parameters, geometry measurements and validation limits. |
+
+Use CAD for subsequent scaling, offset and detailing; use CAM to decide kerf and toolpaths. Analysis DXF includes reference geometry and is **not** a machine-ready cutting file. Manufacturing export remains a separate path. See [exchange formats](docs/en/Export-Formats.md#analysis-export).
+
 ## Reshape a rib and prepare a solid
 
 In [006](docs/en/Geometry-Editor.md) replace a straight rib with one sine cycle, match the opposite edge and repeat the edited unit 3 × 3. Select the wire for its length and bounds. Draw an editable AABB, OBB or convex hull when you need real construction lines. New groups participate in MakeWall.
 
 ![006 · One drawing from wire through MakeWall to a solid](assets/makewall.png)
 
-The MakeWall summary covers the drawing. The properties window can isolate a selection and try thickness, depth and density without changing the model. Wait for the update notice to clear before reading new results.
+The MakeWall summary covers the drawing. **View Cross-section Properties** can isolate a selection and temporarily try thickness, depth and density without changing the model. Wait for the update notice to clear before reading new results.
 
 ![Edited 006 section with nine holes, centroid and axes](assets/diagrams/section006.svg)
 
 At t = 1.2 mm and d = 10 mm, one region contains nine holes. Net area is **780.450871 mm²** and the total contour length is **1269.731092 mm** before allowances and tool travel. The centroid is (25, 30) mm and the major principal axis is at −52.20256°. Extruding the section gives **7804.508709 mm³**.
 
-[Choose an export format](docs/en/Export-Formats.md) · DXF for CAD paths, SVG for vector drawings, STEP for solid CAD and STL for slicing. The [033 read-back comparison](docs/en/Verification.md) shows how mesh resolution affects measured volume.
+[Choose an export format](docs/en/Export-Formats.md) · DXF for CAD paths, SVG for vector drawings, STEP for solid CAD and STL for slicing. The existing manufacturing path remains separate from the new analysis exports. The [033 read-back comparison](docs/en/Verification.md) shows how mesh resolution affects measured volume.
 
 ## Prepare a compression model in Abaqus/CAE
 

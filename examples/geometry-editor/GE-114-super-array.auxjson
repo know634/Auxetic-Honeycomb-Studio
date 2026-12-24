@@ -1,0 +1,965 @@
+{
+  "schema": "1.0",
+  "library": "2.7.1",
+  "name": "AHS-114-hierarchy",
+  "editor": {
+    "items": [
+      {
+        "id": "e5730ba4c91149ccb67df0a12f3ac9e6",
+        "k": "group",
+        "args": [],
+        "m": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "width": null,
+        "ratio": 1.0,
+        "children": [
+          {
+            "id": "7c076c1819f1404db05180d7962af1be",
+            "k": "group",
+            "args": [],
+            "m": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "width": null,
+            "ratio": 0.8,
+            "children": [
+              {
+                "id": "9204c9d052e24113826f673500b8511d",
+                "k": "group",
+                "args": [],
+                "m": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "width": null,
+                "ratio": 1.0,
+                "children": [
+                  {
+                    "id": "b2f10162b9f24384a0490f8e559ddc52",
+                    "k": "line",
+                    "args": [
+                      0,
+                      0,
+                      17,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "bb7eae9af2d44b3383ed1638934ca99d",
+                    "k": "line",
+                    "args": [
+                      17,
+                      0,
+                      20,
+                      11
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "ad1117a03c3d4adeb9824b7d32935f6b",
+                    "k": "line",
+                    "args": [
+                      20,
+                      11,
+                      8,
+                      16
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "85a19fea991e4726b69ce75c36a0c49b",
+                    "k": "line",
+                    "args": [
+                      8,
+                      16,
+                      0,
+                      12
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "0538774133b24c55984b91c6d0eeab50",
+                    "k": "line",
+                    "args": [
+                      0,
+                      12,
+                      0,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  }
+                ],
+                "data": {},
+                "source": ""
+              }
+            ],
+            "data": {},
+            "source": ""
+          },
+          {
+            "id": "87d773d729ec428ba960aa1746d7df5e",
+            "k": "group",
+            "args": [],
+            "m": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              28.0,
+              0.0
+            ],
+            "width": null,
+            "ratio": 1.0,
+            "children": [
+              {
+                "id": "06bb08a6083d49dea4f6e4a4a3d085e3",
+                "k": "group",
+                "args": [],
+                "m": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  28.0,
+                  0.0
+                ],
+                "width": null,
+                "ratio": 1.0,
+                "children": [
+                  {
+                    "id": "36e16e9bae794e97a25b5707ec3e4a2d",
+                    "k": "line",
+                    "args": [
+                      0,
+                      0,
+                      17,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "ccee810d97534784a5de2b8235edbaf1",
+                    "k": "line",
+                    "args": [
+                      17,
+                      0,
+                      20,
+                      11
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "3090503f367547b59c06446a7783fb58",
+                    "k": "line",
+                    "args": [
+                      20,
+                      11,
+                      8,
+                      16
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "57e6e4716b3848cfb7b457e3a5ea09c5",
+                    "k": "line",
+                    "args": [
+                      8,
+                      16,
+                      0,
+                      12
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "49f3f417b32f4af6a046b7ca6ae4f711",
+                    "k": "line",
+                    "args": [
+                      0,
+                      12,
+                      0,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  }
+                ],
+                "data": {},
+                "source": ""
+              }
+            ],
+            "data": {},
+            "source": ""
+          },
+          {
+            "id": "f4c6ef9cc7c449069bb48aef239705d2",
+            "k": "group",
+            "args": [],
+            "m": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              56.0,
+              0.0
+            ],
+            "width": null,
+            "ratio": 1.2,
+            "children": [
+              {
+                "id": "a56edf1903d4485dadddc613453e8dc4",
+                "k": "group",
+                "args": [],
+                "m": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  56.0,
+                  0.0
+                ],
+                "width": null,
+                "ratio": 1.0,
+                "children": [
+                  {
+                    "id": "06d7e53b349a439e8ad015b8fe6cdb5a",
+                    "k": "line",
+                    "args": [
+                      0,
+                      0,
+                      17,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "8d88d4be980148b4ab81da5b06f1623d",
+                    "k": "line",
+                    "args": [
+                      17,
+                      0,
+                      20,
+                      11
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "c3712723f7004ac8b3fc233f3aa5bb82",
+                    "k": "line",
+                    "args": [
+                      20,
+                      11,
+                      8,
+                      16
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "83127b0df91f46d78745f56da577a178",
+                    "k": "line",
+                    "args": [
+                      8,
+                      16,
+                      0,
+                      12
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "001459f9fd114de88f25380989a49269",
+                    "k": "line",
+                    "args": [
+                      0,
+                      12,
+                      0,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      0.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  }
+                ],
+                "data": {},
+                "source": ""
+              }
+            ],
+            "data": {},
+            "source": ""
+          },
+          {
+            "id": "c98f337a6b8946febeac61e43ba26ebe",
+            "k": "group",
+            "args": [],
+            "m": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              25.0
+            ],
+            "width": null,
+            "ratio": 1.15,
+            "children": [
+              {
+                "id": "c9b24a9b20334d29b8b93844c7f8398c",
+                "k": "group",
+                "args": [],
+                "m": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  25.0
+                ],
+                "width": null,
+                "ratio": 1.0,
+                "children": [
+                  {
+                    "id": "399d73cb06bb46de8625815c03635140",
+                    "k": "line",
+                    "args": [
+                      0,
+                      0,
+                      17,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "e929dab78ed54f76a6a42ffbd639a8d2",
+                    "k": "line",
+                    "args": [
+                      17,
+                      0,
+                      20,
+                      11
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "7acde4cd23074fb294036aac4e6fcec2",
+                    "k": "line",
+                    "args": [
+                      20,
+                      11,
+                      8,
+                      16
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "98173ae5543c4c3ea5ecafe64934cbbb",
+                    "k": "line",
+                    "args": [
+                      8,
+                      16,
+                      0,
+                      12
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "ac85f096bcac4cf9bd65e8b577a76435",
+                    "k": "line",
+                    "args": [
+                      0,
+                      12,
+                      0,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  }
+                ],
+                "data": {},
+                "source": ""
+              }
+            ],
+            "data": {},
+            "source": ""
+          },
+          {
+            "id": "b1617a1d7fac4f0ca46709bbd2010a1c",
+            "k": "group",
+            "args": [],
+            "m": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              28.0,
+              25.0
+            ],
+            "width": null,
+            "ratio": 1.3,
+            "children": [
+              {
+                "id": "d1b7d1da4c504a30826f840bec019b60",
+                "k": "group",
+                "args": [],
+                "m": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  28.0,
+                  25.0
+                ],
+                "width": null,
+                "ratio": 1.0,
+                "children": [
+                  {
+                    "id": "f8c52ac4cae54e9594ee79c5afa8e5de",
+                    "k": "line",
+                    "args": [
+                      0,
+                      0,
+                      17,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "fa417815815e48d09cd21e61b6b9bacb",
+                    "k": "line",
+                    "args": [
+                      17,
+                      0,
+                      20,
+                      11
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "3b0b5623c366469b92b57b5bce004c88",
+                    "k": "line",
+                    "args": [
+                      20,
+                      11,
+                      8,
+                      16
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "74a93f89232b41c6988bdd59c5b3fa11",
+                    "k": "line",
+                    "args": [
+                      8,
+                      16,
+                      0,
+                      12
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "e1177304cd5c427eba18470a4bf33256",
+                    "k": "line",
+                    "args": [
+                      0,
+                      12,
+                      0,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      28.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  }
+                ],
+                "data": {},
+                "source": ""
+              }
+            ],
+            "data": {},
+            "source": ""
+          },
+          {
+            "id": "0f2fed030ec34f1380c2a6719c80fc3a",
+            "k": "group",
+            "args": [],
+            "m": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              56.0,
+              25.0
+            ],
+            "width": null,
+            "ratio": 1.5,
+            "children": [
+              {
+                "id": "6fec4e0254c44d7e9e26658432e56b05",
+                "k": "group",
+                "args": [],
+                "m": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  56.0,
+                  25.0
+                ],
+                "width": null,
+                "ratio": 1.0,
+                "children": [
+                  {
+                    "id": "2a95af6563824f38b4d1a8c3b1aaeb0e",
+                    "k": "line",
+                    "args": [
+                      0,
+                      0,
+                      17,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "e81a6d4cef584ec8a2ef66e9e2caf33e",
+                    "k": "line",
+                    "args": [
+                      17,
+                      0,
+                      20,
+                      11
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "e96994a0459945a9b05bc6fdfd3848ac",
+                    "k": "line",
+                    "args": [
+                      20,
+                      11,
+                      8,
+                      16
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "afda343b84cf445bac488a5e477286af",
+                    "k": "line",
+                    "args": [
+                      8,
+                      16,
+                      0,
+                      12
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  },
+                  {
+                    "id": "d63799b8cc9e4643a46f94f778c48cbb",
+                    "k": "line",
+                    "args": [
+                      0,
+                      12,
+                      0,
+                      0
+                    ],
+                    "m": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      56.0,
+                      25.0
+                    ],
+                    "width": 0.8,
+                    "ratio": 1.0,
+                    "children": [],
+                    "data": {},
+                    "source": ""
+                  }
+                ],
+                "data": {},
+                "source": ""
+              }
+            ],
+            "data": {},
+            "source": ""
+          }
+        ],
+        "data": {},
+        "source": ""
+      }
+    ],
+    "depth": 10.0,
+    "view": {
+      "center": [
+        0.0,
+        0.0
+      ],
+      "zoom": 7.0,
+      "grid": true,
+      "axes": true,
+      "step": 1.0,
+      "snap": true,
+      "magnet": true,
+      "mode": "wire",
+      "camera": "ISO",
+      "overlay": false,
+      "yaw": 32
+    }
+  },
+  "simulation": null,
+  "cell_studio": null
+}

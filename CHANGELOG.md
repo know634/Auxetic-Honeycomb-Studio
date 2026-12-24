@@ -1,5 +1,13 @@
 # Changelog · 更新记录
 
+## 2026-12-24 · Desktop 1.1.3 / 1.1.4 · Documentation refresh
+
+- **Desktop 1.1.3** · Linear, Polar and UV arrays with thickness multipliers and section-aware spacing for Linear/orthogonal UV; quick and exact edits, nine skeleton-AABB snap targets, orthogonal guides, improved previews, separate material section bounds and convex hull readings.
+- **Desktop 1.1.4** · Super Array groups, atom-owned absolute rib thickness and recursive multipliers, no global inherited thickness; blue AABB snap markers; dedicated cross-section properties and SVG/DXF analysis exports with native centre points and independent layers.
+- **Repository** · Bilingual navigation, illustrations, actual example outputs and updated guides. Desktop distribution is still separate. Library38 2.7.1 and research companion 1.1.0 are unchanged. [Documentation update validation](docs/Repository-Update-20261224.md).
+
+1.1.3 新增直线/环形/UV 阵列倍率、直线与正交 UV 截面自适应、快调与精调、骨架 AABB 九点捕捉、正交辅助线、预览增强、截面边界分离与凸包读数。1.1.4 统一超级阵列组树、原子绝对肋厚及递归倍率，取消全局继承；新增蓝色捕捉点、截面属性入口及 SVG/DXF 分析导出。仓库同步双语入口、图件、实际示例和专题文档，不分发桌面程序或源码，Library38 与研究配套版本保持不变。
+
 ## 2026-12-22 · Desktop 1.1.2 and research companion 1.1.0
 
 - **Desktop 1.1.2** · Trial controls stay responsive while the final calculation runs. Report output waits for the final values. The editor adds thickness and depth sliders. Tables and numeric labels use revised typography.

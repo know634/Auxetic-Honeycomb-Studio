@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="352" viewBox="0 0 1120 352" role="img"><title>Recursive rib thickness model: 2 mm × 1.5 × instance ratio × 2</title>
+<rect width="1120" height="352" rx="12" fill="#f4f9f9"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="404" y="16" width="312" height="61" rx="8" fill="#086d69" stroke="#086d69" />
+<text x="560" y="41" text-anchor="middle" font-size="20" fill="white" font-weight="bold">Super Array / parent group</text>
+<text x="560" y="65" text-anchor="middle" font-size="20" fill="white" font-weight="normal">r = 2.0</text>
+<path d="M560 77 V96 H190 V113 M560 96 V113 M560 96 H930 V113" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="45" y="113" width="290" height="46" rx="8" fill="white" stroke="#c8dadd" />
+<text x="190" y="143" text-anchor="middle" font-size="21" fill="#086d69" font-weight="bold">Instance group  ·  r = 0.5</text>
+<path d="M190 159 V177" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="45" y="177" width="290" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="190" y="201" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Atom  ·  t₀ = 2 mm</text>
+<text x="190" y="224" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">r = 1.5</text>
+<path d="M100 260 H280" stroke="#086d69" stroke-width="12.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190" y="307" text-anchor="middle" font-size="25" fill="#086d69" font-weight="bold">t = 3 mm</text>
+<rect x="415" y="113" width="290" height="46" rx="8" fill="white" stroke="#c8dadd" />
+<text x="560" y="143" text-anchor="middle" font-size="21" fill="#086d69" font-weight="bold">Instance group  ·  r = 1</text>
+<path d="M560 159 V177" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="415" y="177" width="290" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="560" y="201" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Atom  ·  t₀ = 2 mm</text>
+<text x="560" y="224" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">r = 1.5</text>
+<path d="M470 260 H650" stroke="#086d69" stroke-width="24.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="307" text-anchor="middle" font-size="25" fill="#086d69" font-weight="bold">t = 6 mm</text>
+<rect x="785" y="113" width="290" height="46" rx="8" fill="white" stroke="#c8dadd" />
+<text x="930" y="143" text-anchor="middle" font-size="21" fill="#086d69" font-weight="bold">Instance group  ·  r = 1.5</text>
+<path d="M930 159 V177" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="785" y="177" width="290" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="930" y="201" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Atom  ·  t₀ = 2 mm</text>
+<text x="930" y="224" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">r = 1.5</text>
+<path d="M840 260 H1020" stroke="#086d69" stroke-width="36.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="930" y="307" text-anchor="middle" font-size="25" fill="#086d69" font-weight="bold">t = 9 mm</text>
+<text x="560" y="338" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">The centreline is unchanged; only the section thickness is multiplied.</text>
+</g></svg>

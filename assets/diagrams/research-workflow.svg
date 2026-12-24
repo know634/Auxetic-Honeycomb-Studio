@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="354" viewBox="0 0 1120 354" role="img"><title>AHS and the mechanical metamaterials research workflow</title>
+<rect width="1120" height="354" rx="12" fill="#f4f9f9"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="20" y="18" width="1080" height="48" rx="8" fill="#086d69" stroke="#086d69" />
+<text x="560" y="49" text-anchor="middle" font-size="25" fill="white" font-weight="bold">AHS  |  Mechanical metamaterials</text>
+<rect x="34" y="86" width="324" height="80" rx="8" fill="white" stroke="#c8dadd" />
+<text x="196" y="117" text-anchor="middle" font-size="23" fill="#086d69" font-weight="bold">Cell Studio</text>
+<text x="196" y="144" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">Parametric cells &amp; specimens</text>
+<rect x="398" y="86" width="324" height="80" rx="8" fill="white" stroke="#c8dadd" />
+<text x="560" y="117" text-anchor="middle" font-size="23" fill="#086d69" font-weight="bold">Geometry Editor</text>
+<text x="560" y="144" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">Custom cells &amp; graded ribs</text>
+<rect x="762" y="86" width="324" height="80" rx="8" fill="white" stroke="#c8dadd" />
+<text x="924" y="117" text-anchor="middle" font-size="23" fill="#086d69" font-weight="bold">Simulation Studio</text>
+<text x="924" y="144" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">Supported compression scripts</text>
+<path d="M196 166 V185 H560 M560 166 V205" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196 86 V76 H924 V86" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M917 80 L924 86 L931 80" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="26" y="205" width="704" height="55" rx="8" fill="#e2f1ef" stroke="#b7d7d3" />
+<text x="378" y="239" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">Geometry  •  Section / solid  •  Reports</text>
+<path d="M924 166 V270 L924 280 M918 273 L924 280 L930 273" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142 260 V280 M137 274 L142 280 L147 274" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="34" y="280" width="216" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="142" y="304" text-anchor="middle" font-size="17" fill="#153a46" font-weight="bold">CAD / CAM</text>
+<text x="142" y="326" text-anchor="middle" font-size="16" fill="#086d69" font-weight="normal">DXF · STEP</text>
+<path d="M376 260 V280 M371 274 L376 280 L381 274" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="268" y="280" width="216" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="376" y="304" text-anchor="middle" font-size="17" fill="#153a46" font-weight="bold">Research figures</text>
+<text x="376" y="326" text-anchor="middle" font-size="16" fill="#086d69" font-weight="normal">SVG · PDF</text>
+<path d="M610 260 V280 M605 274 L610 280 L615 274" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="502" y="280" width="216" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="610" y="304" text-anchor="middle" font-size="17" fill="#153a46" font-weight="bold">3D printing</text>
+<text x="610" y="326" text-anchor="middle" font-size="16" fill="#086d69" font-weight="normal">STL</text>
+<rect x="808" y="280" width="232" height="58" rx="8" fill="white" stroke="#c8dadd" />
+<text x="924" y="304" text-anchor="middle" font-size="17" fill="#153a46" font-weight="bold">Abaqus / CAE</text>
+<text x="924" y="326" text-anchor="middle" font-size="16" fill="#086d69" font-weight="normal">Python · CSV</text>
+</g></svg>

@@ -1,18 +1,25 @@
 # Auxetic Honeycomb Studio
 
-[English](README.md) · **Desktop 1.1.2** · Windows x64 · [文档](#guides) · [研究报告](https://doi.org/10.5281/zenodo.25383596) · [公开复核](docs/zh-CN/Verification.md) · [获取桌面版](LICENSING.md) · [实机视频](https://www.bilibili.com/video/BV1ChUJzYEbs/)
+[English](README.md) · **Desktop 1.1.4** · Windows x64 · Library38 2.7.1 · 研究复核配套 1.1.0
 
-从参数化胞元出发，量截面、做阵列、导出 3D 打印实体，或为受支持的试件生成 Abaqus/CAE 建模脚本。
+**专注力学超材料。** 从胞元几何设计、结构构造、几何表征到试件制备与仿真建模，接入研究者已有的 CAD、制造和 Abaqus/CAE 工作流。
+
+AHS 是一款伴随式工业软件（Attached Industrial Software）：不替代通用 CAD、CAE 或切片软件，只为力学超材料研究提供专业能力。一个垂直领域，广度优先，深度渐进。
 
 ![AHS 六手性点阵从中心线到实体，琥珀色标出中心圆环](assets/cover.png)
 
-**快速上手**　[看 38 种构型](docs/zh-CN/Library38.md) · [读一份详细计算书](examples/reports/012_Properties_ZH.pdf) · [运行公开复核](docs/zh-CN/Verification.md)
+| 快速入口 | 直接访问 |
+|---|---|
+| **获取桌面版** | [使用资格、授权及获取方式](LICENSING.md) · [1.0 实机视频](https://www.bilibili.com/video/BV1ChUJzYEbs/) |
+| **了解软件** | [38 种构型图鉴](docs/zh-CN/Library38.md) · [专题文档](#guides) · [Desktop 1.1.4 亮点](#desktop-highlights) |
+| **科研资料** | [方法报告 v1.1.0](https://doi.org/10.5281/zenodo.25510373) · [全版本 DOI](https://doi.org/10.5281/zenodo.25383596) · [公开复核](docs/zh-CN/Verification.md) |
+| **查看实际产物** | [A4 计算书](docs/zh-CN/Engineering-Reports.md) · [可编辑工程、SVG 与 DXF](examples/geometry-editor/README.md) · [更新记录](CHANGELOG.md) |
 
 仓库提供图解指南、计算书样例和可运行的研究复核程序。Windows 桌面软件及工程源码[单独授权](LICENSING.md)。
 
-## 从哪里开始
+## 一个研究领域 · 三大工作台
 
-![01 可送受支持试件到 02。01 与 03 均可表征和制造导出，02 也可独立读取 CSV。](assets/diagrams/workflow.svg)
+![01 可送受支持试件到 02。01 与 03 均可表征和制造导出，02 也可独立读取 CSV。](assets/diagrams/research-workflow.svg)
 
 - **01 [Cell Studio](docs/zh-CN/Cell-Studio.md)**　调整胞元参数，检查有限阵列。把支持的试件与压板一起送入 02。
 - **02 [Simulation Studio](docs/zh-CN/Simulation-Studio.md)**　配置压缩模型，也可单独读入结果 CSV。
@@ -49,19 +56,56 @@
 | 012 · 六手性蜂窝 · 3 × 3 | [8 pages](examples/reports/012_Properties_EN.pdf) | [详细版 8 页](examples/reports/012_Properties_ZH.pdf) |
 | 033 · 简单立方 · 单胞 | [2 pages](examples/reports/033_Summary_EN.pdf) | [摘要版 2 页](examples/reports/033_Summary_ZH.pdf) |
 
+<a id="desktop-highlights"></a>
+
+## Desktop 1.1.4 · 构造梯度胞元结构
+
+### Super Array 超级阵列 — 不必逐个重画胞元
+
+[![代码绘制的直线、环形和 UV 阵列变肋厚示意](assets/diagrams/super-array.svg)](docs/zh-CN/Geometry-Editor.md#super-array)
+
+直线、环形阵列使用实例倍率；UV 阵列将行列倍率相乘，也可直接设定倍率矩阵。研究者可以制备可控厚度梯度的几何变体，供后续独立实验或仿真比较。直线与正交 UV 支持按真实截面投影自适应排布；包络相接不等于材料必然连通。
+
+### 层级肋厚 — 从一根肋到一整套梯度结构
+
+[![层级累乘算例：原子 2 mm，基础倍率 1.5，三个实例倍率 0.5/1/1.5，外组倍率 2，得到 3/6/9 mm](assets/diagrams/rib-hierarchy.svg)](docs/zh-CN/Geometry-Editor.md#rib-thickness)
+
+绝对肋厚只属于原子肋，每个适用层级仅持有自己的无量纲倍率。实际肋厚等于原子绝对肋厚乘以路径中的全部倍率，取消隐式全局肋厚及继承。可独立修改单肋、实例或整个阵列，而不缩放骨架。这样能为梯度胞元结构提供独立可控的几何变量，但不能仅凭几何预测等效力学性能。
+
+[![Desktop 1.1.4 · 阵列大组的独立倍率及 AABB 九点吸附标记](assets/views/editor114/group.png)](examples/geometry-editor/README.md)
+
+### 真实截面边界 — 度量材料，而不只是骨架
+
+![代码绘制的 V 形斜肋算例：骨架不变，而加厚后材料尖角超出骨架框](assets/diagrams/section-boundary.svg)
+
+骨架 AABB 用于定位与九点吸附；截面 AABB 基于实际成壁边界，包含尖角外伸。凸包面积、周长、填充率，以及 AABB、OBB、形心与惯性主轴，为有限试件提供不同几何参考域。参考域选择取决于研究问题。[阅读几何定义](docs/zh-CN/Physical-Properties.md#section-envelopes)。
+
+### 分析图接入 CAD 与科研排版
+
+[![1.1.4 实际导出的截面分析图，包含独立勾选的框线与轴线](assets/views/editor114/svg-preview.png)](examples/geometry-editor/GE-114-section.svg)
+
+| Desktop 1.1.4 实际样例 | 二次使用 |
+|---|---|
+| [可编辑的梯度 UV 工程](examples/geometry-editor/GE-114-super-array.auxjson) | 在 1.1.4 画板打开，独立调整原子或实例。 |
+| [分析 SVG](examples/geometry-editor/GE-114-section.svg) | 矢量截面、选定分析线与可编辑标注，用于科研配图。 |
+| [分析 DXF](examples/geometry-editor/GE-114-section.dxf) | 1:1 mm 世界坐标、闭合轮廓、有名图层和原生 POINT 中心点，交给 CAD 二次编辑。 |
+| [算例说明和实机截图](examples/geometry-editor/README.md) | 实际产物、参数、几何读数与验证边界。 |
+
+缩放、偏移和加工细化继续交由 CAD，割缝及刀路规划交由 CAM。分析 DXF 含辅助几何，**不能直接视为上机切割文件**。制造导出仍为独立入口。[查看格式说明](docs/zh-CN/Export-Formats.md#analysis-export)。
+
 ## 换一条肋，再成壁
 
 在 [006 换肋示例](docs/zh-CN/Geometry-Editor.md)中，用一段正弦波替换直线，配好对边，再排成 3 × 3。选中骨架即可读长度和框尺寸。要真正绘制边界，可生成 AABB、OBB 或凸包线组。新线组也会参与成壁。
 
 ![006 同一阵列的骨架、成壁截面与拉伸实体](assets/makewall.png)
 
-MakeWall 摘要统计全图。属性弹窗可以单独取出选区，临时调整壁厚、深度和密度。试算不回写，等更新提示消失后再读新值。
+MakeWall 摘要统计全图。「查看截面物理属性」可以单独取出选区，临时调整壁厚、深度和密度。试算不回写，等更新提示消失后再读新值。
 
 ![006 换肋截面的九个孔、形心和主轴](assets/diagrams/section006.svg)
 
 壁厚 1.2 mm、深度 10 mm 时，一个区域内有九个孔。净面积 **780.450871 mm²**，内外轮廓总长 **1269.731092 mm**，尚未计入割缝补偿和空行程。形心位于 (25, 30) mm，较大主矩对应的轴角为 −52.20256°。拉伸体积 **7804.508709 mm³**。
 
-[选择制造格式](docs/zh-CN/Export-Formats.md)　DXF 用于 CAD 线框与轮廓，SVG 用于矢量图，STEP 交换实体，STL 交给切片软件。[033 读回对比](docs/zh-CN/Verification.md)展示了网格分辨率对体积的影响。
+[选择制造格式](docs/zh-CN/Export-Formats.md)　DXF 用于 CAD 线框与轮廓，SVG 用于矢量图，STEP 交换实体，STL 交给切片软件。既有制造导出与分析导出分离。[033 读回对比](docs/zh-CN/Verification.md)展示了网格分辨率对体积的影响。
 
 ## 在 Abaqus/CAE 中建立压缩模型
 

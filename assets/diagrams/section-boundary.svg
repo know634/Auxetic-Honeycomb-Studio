@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="348" viewBox="0 0 1120 348" role="img"><title>Actual V-shaped rib boundary at 1 mm and 2 mm thickness</title>
+<rect width="1120" height="348" rx="12" fill="#f4f9f9"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M176.5029 70.2485 L280.0000 277.2426 L383.4971 70.2485 L366.5029 61.7515 L280.0000 234.7574 L193.4971 61.7515 Z" stroke="#086d69" stroke-width="1" fill="#acd9d3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185.0000 66.0000 L280.0000 256.0000 L375.0000 66.0000" stroke="#153a46" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="185" y="66" width="190" height="190" rx="0" fill="none" stroke="#347bc3" stroke-dasharray="6 5" stroke-width="2"/>
+<rect x="176.5029416855008" y="61.75147084275042" width="206.99411662899843" height="215.49117494349758" rx="0" fill="none" stroke="#a76519" stroke-dasharray="7 4" stroke-width="2"/>
+<text x="280" y="32" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">Rib thickness = 1 mm</text>
+<text x="280" y="315" text-anchor="middle" font-size="20" fill="#a76519" font-weight="bold">Section min Y = −1.118034 mm</text>
+<path d="M728.0059 74.4971 L840.0000 298.4853 L951.9941 74.4971 L918.0059 57.5029 L840.0000 213.5147 L761.9941 57.5029 Z" stroke="#086d69" stroke-width="1" fill="#acd9d3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745.0000 66.0000 L840.0000 256.0000 L935.0000 66.0000" stroke="#153a46" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="745" y="66" width="190" height="190" rx="0" fill="none" stroke="#347bc3" stroke-dasharray="6 5" stroke-width="2"/>
+<rect x="728.0058833710016" y="57.50294168550079" width="223.9882332579968" height="240.98234988699522" rx="0" fill="none" stroke="#a76519" stroke-dasharray="7 4" stroke-width="2"/>
+<text x="840" y="32" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">Rib thickness = 2 mm</text>
+<text x="840" y="315" text-anchor="middle" font-size="20" fill="#a76519" font-weight="bold">Section min Y = −2.236068 mm</text>
+<path d="M310 335 H344" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="353" y="341" text-anchor="start" font-size="17" fill="#153a46" font-weight="normal">Skeleton AABB</text>
+<path d="M610 335 H644" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="653" y="341" text-anchor="start" font-size="17" fill="#153a46" font-weight="normal">Section AABB</text>
+</g></svg>

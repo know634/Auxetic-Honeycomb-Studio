@@ -13,4 +13,18 @@ Keep the `.auxjson` project for future edits. In **01** choose a cell, array or 
 - **STEP · solid CAD** — In 01, CadQuery / OCCT builds analytic surfaces for rings, horseshoe arcs and spatial rods. 021 and 026 retain sampled curves. In 03 the solid is extruded from a sampled profile. Inspect small radii and depth in the receiving CAD system.
 - **STL · slicing** — Import the binary triangle mesh as mm. Inspect connectivity, thin walls, minimum clearance and overall dimensions before printing.
 
-Geometry exports omit platens, annotations and construction guides. Design real joints for 022–025 before printing separate ideal-hinge plates. Test a small array before a large spatial STEP union. For contact, loading and mesh settings use [02 and its Python script](Simulation-Studio.md).
+Ordinary manufacturing geometry exports omit platens, annotations and construction guides; the new section analysis export below is separate. Design real joints for 022–025 before printing separate ideal-hinge plates. Test a small array before a large spatial STEP union. For contact, loading and mesh settings use [02 and its Python script](Simulation-Studio.md).
+
+<a id="analysis-export"></a>
+
+## Cross-section analysis export (Desktop 1.1.4)
+
+In 03 open **View Cross-section Properties**; after the final calculation, export SVG or DXF. The actual section and holes are always included. AABB, OBB, hull, centres, centroid and axes follow the selected overlays. Temporary calculations export their current final result, not modifications to the model.
+
+[![Actual analysis figure](../../assets/views/editor114/svg-preview.png)](../../examples/geometry-editor/GE-114-section.svg)
+
+- **SVG:** vector paths, transparent background, editable text with Times New Roman font declaration and fallback. For publications and subsequent layout.
+- **DXF:** R2018, mm, original XY coordinates. Section and envelope loops are editable CAD polylines; AABB/OBB centres and centroid are native POINT entities. Analysis elements and annotations have separate named layers. TEXT uses an appropriate font style; the receiving CAD system must have the font.
+- **CAD/CAM:** use NODE snap for a chosen centre, then e.g. SCALE by 1.05 if research preparation calls for a proportional enlargement. This is not uniform offset; use CAD OFFSET for equal-distance allowance. Isolate desired SECTION contours, excluding overlays and labels, before CAM. Kerf, tolerances and actual toolpaths require a separate process.
+
+[Download real SVG and DXF and check the example notes](../../examples/geometry-editor/README.md). Native CAD capture was not exercised in the Linux offscreen validation.

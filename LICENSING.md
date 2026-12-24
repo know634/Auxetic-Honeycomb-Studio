@@ -2,7 +2,7 @@
 
 Copyright © 2026 Genrong Xu. [Contact](mailto:know634@foxmail.com) · [English](README.md) · [中文](README.zh-CN.md)
 
-## AHS Desktop 1.1.2 · Windows x64
+## AHS Desktop 1.1.4 · Windows x64
 
 桌面程序和工程源码单独授权。本仓库仅提供产品说明及公开研究复核资料。以下为《AHS 软件许可协议 1.1》的选购摘要，具体权利以订购时确认的协议、订单或书面授权记录为准。既有订单沿用原约定。
 

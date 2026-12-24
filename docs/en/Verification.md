@@ -4,7 +4,7 @@
 
 [Methods report 1.1.0](https://doi.org/10.5281/zenodo.25510373) · [All versions](https://doi.org/10.5281/zenodo.25383596) · [Citation](../../CITATION.cff)
 
-The [archived companion](../../verification/README.md) retains its pre-publication citation note so the [checksums](../../verification/SHA256SUMS) stay valid. Cite **10.5281/zenodo.25510373** for this revision. The Desktop observations in the extension are from 1.1.2.
+The [archived companion](../../verification/README.md) retains its citation note and original [checksum manifest](../../verification/SHA256SUMS). Repository baseline `4997f50` already has a README-only checksum discrepancy; the other 18 listed files match. No archive files or hashes were changed in this refresh. Cite **10.5281/zenodo.25510373** for this revision. The Desktop observations in the extension are from 1.1.2.
 
 ## Start at the repository root
 

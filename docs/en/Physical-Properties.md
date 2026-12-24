@@ -75,3 +75,15 @@ V=\tfrac16\left|\sum_f a\cdot(b\times c)\right|,\quad S=\tfrac12\sum_f\lVert(b-a
 $$
 
 The isolated mesh has volume 357.416791 mm³ and surface area 1018.780804 mm². In a periodic cube only 87.496871 mm³ falls inside 8000 mm³, giving 1.093711%. Planar moments require a specified cut. See [mesh refinement](Verification.md) and the [input values in the sample](Engineering-Reports.md).
+
+<a id="section-envelopes"></a>
+
+## Section envelopes and reference domains (Desktop 1.1.3–1.1.4)
+
+![Exact mitered V-rib example illustrating skeleton and section AABBs](../../assets/diagrams/section-boundary.svg)
+
+The selected skeleton AABB serves positioning; the **section AABB** is computed after wall construction and unions, including protruding corners. In the illustration, two ribs connect (−5, 10), (0, 0), (5, 10) mm. The exact mitered section has minimum Y of −1.118034 mm at 1 mm thickness and −2.236068 mm at 2 mm, although the skeleton minimum stays zero.
+
+For the union of all material regions S, let H be its overall planar convex hull. Hull area and perimeter describe the outer envelope; holes are not hull inner loops, and gaps between separated regions may lie inside H. The hull fill fraction is 100 × A(S)/A(H) %. Use the relevant AABB, OBB, convex hull or periodic reference domain; they are not interchangeable. The two box centres and actual area centroid are distinct geometric definitions, even when they coincide by symmetry. Changing thickness changes the final section and thus may change all these readings.
+
+The [1.1.4 example](../../examples/geometry-editor/README.md) includes a real exported section and analysis layers. In **View Cross-section Properties**, these are inspection overlays only; explicit drawing commands create construction geometry separately.
