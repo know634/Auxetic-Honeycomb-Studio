@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="385" viewBox="0 0 1120 385" role="img"><title>AHS：力学超材料研究工作流</title>
+<rect width="1120" height="385" rx="12" fill="#f4f9f9"/>
+<g font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif">
+<text x="34" y="38" text-anchor="start" font-size="26" fill="#153a46" font-weight="bold">力学超材料研究工作流</text>
+<rect x="32" y="64" width="328" height="99" rx="8" fill="white" stroke="#c8dadd" />
+<text x="196" y="92" text-anchor="middle" font-size="23" fill="#086d69" font-weight="bold">01 胞元工作台</text>
+<text x="196" y="120" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">参数化胞元与有限阵列</text>
+<text x="196" y="143" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">制备受支持的压缩试件</text>
+<rect x="396" y="64" width="328" height="99" rx="8" fill="white" stroke="#c8dadd" />
+<text x="560" y="92" text-anchor="middle" font-size="23" fill="#086d69" font-weight="bold">03 几何编辑器</text>
+<text x="560" y="120" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">自定义胞元与梯度肋厚</text>
+<text x="560" y="143" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">编辑平面结构</text>
+<rect x="760" y="64" width="328" height="99" rx="8" fill="white" stroke="#c8dadd" />
+<text x="924" y="92" text-anchor="middle" font-size="23" fill="#086d69" font-weight="bold">02 仿真工作台</text>
+<text x="924" y="120" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">压缩建模脚本</text>
+<text x="924" y="143" text-anchor="middle" font-size="17" fill="#153a46" font-weight="normal">结果后处理</text>
+<path d="M196 163 V193 H560 M560 163 V211" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196 64 V51 H924 V64" stroke="#a76519" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M917 58 L924 64 L931 58" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="211" width="692" height="54" rx="8" fill="#e2f1ef" stroke="#b7d7d3" />
+<text x="378" y="244" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">几何表征 · 材料截面 · 拉伸实体</text>
+<path d="M924 163 V282 M918 276 L924 282 L930 276" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142 265 V282 M137 276 L142 282 L147 276" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="282" width="220" height="63" rx="8" fill="white" stroke="#c8dadd" />
+<text x="142" y="308" text-anchor="middle" font-size="18" fill="#153a46" font-weight="bold">CAD / CAM</text>
+<text x="142" y="330" text-anchor="middle" font-size="17" fill="#086d69" font-weight="normal">DXF · STEP</text>
+<path d="M378 265 V282 M373 276 L378 282 L383 276" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="268" y="282" width="220" height="63" rx="8" fill="white" stroke="#c8dadd" />
+<text x="378" y="308" text-anchor="middle" font-size="18" fill="#153a46" font-weight="bold">科研图件与计算书</text>
+<text x="378" y="330" text-anchor="middle" font-size="17" fill="#086d69" font-weight="normal">SVG · PDF</text>
+<path d="M614 265 V282 M609 276 L614 282 L619 276" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="504" y="282" width="220" height="63" rx="8" fill="white" stroke="#c8dadd" />
+<text x="614" y="308" text-anchor="middle" font-size="18" fill="#153a46" font-weight="bold">增材制造</text>
+<text x="614" y="330" text-anchor="middle" font-size="17" fill="#086d69" font-weight="normal">STL</text>
+<rect x="794" y="282" width="260" height="63" rx="8" fill="white" stroke="#c8dadd" />
+<text x="924" y="308" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Abaqus / CAE</text>
+<text x="924" y="330" text-anchor="middle" font-size="17" fill="#086d69" font-weight="normal">Python · CSV</text>
+<text x="560" y="371" text-anchor="middle" font-size="16" fill="#153a46" font-weight="normal">琥珀色虚线：只有胞元工作台中受支持的试件可进入脚本建模流程。</text>
+</g></svg>

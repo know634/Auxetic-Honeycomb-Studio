@@ -6,9 +6,9 @@
 
 **v2.7.1** · 32 planar and 6 spatial cells. Dark lines show the first preset, pale lines show repeats. Spatial drawings are projections. Use [Cell Studio](Cell-Studio.md) for the library or [Geometry Editor](Geometry-Editor.md) for the planar subset.
 
-**Read the source labels** · D specified construction · F reconstructed literature motif · V local variant · U exact correspondence unresolved. Linked studies give context. A shape alone cannot establish a negative Poisson ratio.
+**Read the source labels** · D specified construction · F reconstructed literature motif · V AHS geometric variant · U exact correspondence unresolved. Linked studies give context. A shape alone cannot establish a negative Poisson ratio.
 
-The 60 presets include 49 with Pre generation, 4 ideal hinges and 7 spatial strut cases without it. The count refers to [script generation](Simulation-Studio.md). [First-preset data](../../verification/results/catalogue.csv) use mm, degrees, ratios and counts.
+The 60 presets include 49 supporting Abaqus/CAE preprocessing model-generation scripts (Pre), with four ideal-hinge and seven spatial-strut cases requiring independent modelling. Preset identifiers correspond to software options: atlas (atlas preset), paper (literature preset), legacy (previous example), with equal, trial and second denoting other named variants for particular cells. The count refers to [script generation](Simulation-Studio.md). [First-preset data](../../verification/results/catalogue.csv) use mm, degrees, ratios and counts.
 
 [Reference grids](#001) · [Re-entrant cells](#005) · [Connected stars](#007) · [Chiral networks](#010) · [Curved ribs](#018) · [Rotating units](#022) · [Reinforced and compound cells](#026) · [Spatial lattices](#033)
 

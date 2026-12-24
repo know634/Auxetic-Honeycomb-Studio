@@ -12,11 +12,11 @@ Extract the desktop release to an empty permanent folder. Online, run either `01
 
 ### Do I need Abaqus?
 
-Only for the Abaqus workflow. Run Pre and Post in separately obtained Abaqus/CAE 2026. [Design](Cell-Studio.md), [exchange](Export-Formats.md) and CSV plotting work independently.
+Only for the Abaqus workflow. Run preprocessing (Pre) model-generation and post-processing (Post) scripts in separately obtained Abaqus/CAE 2026. [Design](Cell-Studio.md), [exchange](Export-Formats.md) and CSV plotting work independently.
 
-### Can I send an edited curve to compression?
+### Can custom curves directly generate compression-model scripts?
 
-[03](Geometry-Editor.md) edits 32 planar motifs and custom geometry for export. [02](Simulation-Studio.md) accepts supported snapshots from 01. See [the 49 supported presets](Library38.md) and [material sources](Material-Library.md).
+[Geometry Editor](Geometry-Editor.md) edits 32 planar architectures and custom geometry for export; custom compression models must be prepared separately in external CAE software. [Simulation Studio](Simulation-Studio.md) accepts supported Cell Studio specimens only. See [the 49 supported presets](Library38.md) and [material sources](Material-Library.md).
 
 ### How can I check the examples without Desktop?
 

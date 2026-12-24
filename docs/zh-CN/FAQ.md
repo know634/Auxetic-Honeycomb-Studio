@@ -12,11 +12,11 @@
 
 ### 必须安装 Abaqus 吗？
 
-仅 Abaqus 流程需要。Pre 和 Post 在另行取得的 Abaqus/CAE 2026 中运行。[设计](Cell-Studio.md)、[导出](Export-Formats.md)和 CSV 绘图可独立使用。
+仅 Abaqus 流程需要。前处理建模脚本（Pre）和后处理脚本（Post）在另行取得的 Abaqus/CAE 2026 中运行。[设计](Cell-Studio.md)、[导出](Export-Formats.md)和 CSV 绘图可独立使用。
 
-### 自定义曲线能送去压缩吗？
+### 自定义曲线可以直接生成压缩仿真脚本吗？
 
-[03](Geometry-Editor.md) 可编辑 32 个平面构型及自绘几何并导出。[02](Simulation-Studio.md) 接收 01 的受支持快照。可查[支持的 49 套预设](Library38.md)与[材料出处](Material-Library.md)。
+[几何编辑器](Geometry-Editor.md)可编辑 32 个平面构型及自绘几何并导出；自定义几何的压缩模型需要在外部 CAE 软件中另行准备。[仿真工作台](Simulation-Studio.md)仅接收胞元工作台中受支持的试件。可查[支持的 49 套预设](Library38.md)与[材料出处](Material-Library.md)。
 
 ### 没有桌面版如何复算？
 

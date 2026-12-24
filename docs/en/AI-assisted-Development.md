@@ -1,10 +1,10 @@
 [AHS Desktop](../../README.md) · [简体中文](../zh-CN/AI-assisted-Development.md) · [FAQ](FAQ.md)
 
-# AI for Science · Check a drawing against its algorithm
+# AI for Science · Deterministic geometry for research
 
-AHS runs without an LLM. A licensed developer can use a local assistant to vary an input, call an existing constructor and inspect the resulting coordinates. Start in a working copy and read `AGENTS.md`, `license.txt` and the third-party notices. Keep the baseline unchanged.
+AHS runs without a large language model. Parametric cell coordinates are computed by deterministic geometry algorithms and can be checked independently against equations and public research data. Researchers with separately licensed Desktop engineering source may also use a local AI assistant for parametric experiments and result checks; consult the accompanying licence, development guide and third-party notices first.
 
-## A small experiment
+## Parametric geometry check (requires licensed Desktop source)
 
 > Use the local 005 atlas preset. Run the project constructor and export the actual node positions and repeat vectors. Draw the unit and a 4 × 4 repeat from those values. Change only w from 12 to 15 mm. Report the two horizontal pitches and any seam error. Keep project sources unchanged.
 

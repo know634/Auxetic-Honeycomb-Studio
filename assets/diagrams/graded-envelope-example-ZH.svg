@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="790" viewBox="0 0 1220 790" role="img"><title>AHS graded re-entrant patch: distinct section envelopes and axes</title>
+<rect width="1220" height="790" rx="12" fill="#f4f9f9"/>
+<g font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif">
+<text x="30" y="42" text-anchor="start" font-size="31" fill="#153a46" font-weight="bold">梯度内凹胞元试件</text>
+<text x="30" y="69" text-anchor="start" font-size="19" fill="#153a46" font-weight="normal">截面分析 · 六个独立胞元 · 几何单位 mm</text>
+<rect x="24" y="92" width="728" height="681" rx="10" fill="white" stroke="#c8dadd" />
+<rect x="770" y="92" width="426" height="681" rx="10" fill="white" stroke="#c8dadd" />
+<path d="M-3.6349871999999999 2.54524544 L-3.9755636299999999 12.97718744 L13.554290119999999 0.70265169999999999 L3.6349871999999999 -2.54524544 L3.9755636299999999 -12.97718744 L-13.554290119999999 -0.70265169999999999Z M3.2302542700000001 -11.600773999999999 L2.9182291600000001 -2.0433660499999999 L12.005973750000001 0.93225228000000004 L-3.2302542700000001 11.600773999999999 L-2.9182291600000001 2.0433660499999999 L-12.005973750000001 -0.93225228000000004Z M29.135272780000001 -38.272133179999997 L11.113927800000001 -25.653451579999999 L21.2114218 -22.347208980000001 L20.864727219999999 -11.727866819999999 L38.886072200000001 -24.346548420000001 L28.7885782 -27.652791019999999Z M21.929454870000001 -13.69417174 L22.23536185 -23.064179530000001 L13.325808329999999 -25.981452409999999 L28.070545129999999 -36.305828259999998 L27.76463815 -26.935820469999999 L36.674191669999999 -24.018547590000001Z M4.0554182000000001 -46.124660310000003 L-13.720181159999999 -33.67805164 L-3.7117827000000001 -30.400981770000001 L-4.0554182000000001 -19.875339690000001 L13.720181159999999 -32.32194836 L3.7117827000000001 -35.599018229999999Z M-3.1503996999999999 -21.54669887 L-2.8414336499999999 -31.010406740000001 L-11.840082710000001 -33.956852339999998 L3.1503996999999999 -44.45330113 L2.8414336499999999 -34.989593259999999 L11.840082710000001 -32.043147660000002Z M45.955436779999999 -47.16796635 L45.598545309999999 -36.236290590000003 L64.439042330000007 -49.428548630000002 L54.044563220000001 -52.83203365 L54.401454690000001 -63.763709409999997 L35.560957670000001 -50.571451369999998Z M52.804363209999998 -60.814252029999999 L52.50865314 -51.756577839999999 L61.121221540000001 -48.936547390000001 L47.195636790000002 -39.185747970000001 L47.49134686 -48.243422160000001 L38.878778459999999 -51.063452609999999Z M29.24174554 -71.468763670000001 L10.89273975 -58.62065149 L21.109027789999999 -55.27551193 L20.75825446 -44.531236329999999 L39.107260250000003 -57.37934851 L28.890972210000001 -60.72448807Z M22.035927640000001 -46.890802229999998 L22.337755860000001 -56.135876580000001 L13.54699638 -59.014252489999997 L27.964072359999999 -69.109197769999994 L27.662244139999999 -59.864123419999999 L36.453003619999997 -56.985747510000003Z M4.1352727800000002 -79.272133179999997 L-13.886072199999999 -66.653451579999995 L-3.7885781999999999 -63.347208979999998 L-4.1352727800000002 -52.727866820000003 L13.886072199999999 -65.346548420000005 L3.7885781999999999 -68.652791019999995Z M-3.0705451300000002 -54.694171740000002 L-2.7646381500000001 -64.064179530000004 L-11.674191670000001 -66.981452410000003 L3.0705451300000002 -77.305828259999998 L2.7646381500000001 -67.935820469999996 L11.674191670000001 -65.018547589999997Z" transform="translate(323.842429202 613.042021260) scale(4.780532807111)" fill="#acd9d3" fill-rule="evenodd" stroke="#086d69" stroke-width="1.9" vector-effect="non-scaling-stroke"/>
+<path d="M257.459605 675.079892 L631.895385 675.079892 L631.895385 234.078988 L257.459605 234.078988 Z" stroke="#2367a9" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 5"/>
+<path d="M641.805981 366.983393 L316.776886 687.199135 L91.184506 458.215742 L416.213601 138.000000 Z" stroke="#a76519" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<path d="M304.837117 675.079892 L259.045701 609.682972 L257.459605 294.403009 L343.611236 234.078988 L583.910368 308.217517 L631.895385 376.747223 L388.639158 616.401071 Z" stroke="#7845a5" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M204.539497 411.380025 L684.815494 411.380025" stroke="#71818b" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4 2 4"/>
+<path d="M423.277512 728.000000 L423.277512 181.158879" stroke="#71818b" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4 2 4"/>
+<path d="M204.539497 217.092918 L684.815494 643.682847" stroke="#b94b43" stroke-width="1.65" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 5"/>
+<path d="M204.539497 657.646078 L627.764146 181.158879" stroke="#b94b43" stroke-width="1.65" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 5"/>
+<circle cx="444.677495" cy="454.579440" r="5" fill="white" stroke="#2367a9" stroke-width="2.3"/>
+<path d="M450.677495 454.579440 H469.677495" stroke="#2367a9" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="475.677495" y="457.579440" text-anchor="start" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">Cₐ</text>
+<text x="475.677495" y="457.579440" text-anchor="start" font-size="19" font-weight="bold" fill="#2367a9">Cₐ</text>
+<circle cx="366.495244" cy="412.599567" r="5" fill="white" stroke="#a76519" stroke-width="2.3"/>
+<text x="375.495244" y="397.599567" text-anchor="start" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">Cₒ</text>
+<text x="375.495244" y="397.599567" text-anchor="start" font-size="19" font-weight="bold" fill="#a76519">Cₒ</text>
+<circle cx="423.277512" cy="411.380025" r="5" fill="white" stroke="#b94b43" stroke-width="2.3"/>
+<circle cx="423.27751152183254" cy="411.3800253798089" r="3.3" fill="#b94b43"/>
+<text x="434.277512" y="400.380025" text-anchor="start" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">G</text>
+<text x="434.277512" y="400.380025" text-anchor="start" font-size="19" font-weight="bold" fill="#b94b43">G</text>
+<text x="692.815494" y="404.380025" text-anchor="start" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">Xc</text>
+<text x="692.815494" y="404.380025" text-anchor="start" font-size="19" font-weight="bold" fill="#71818b">Xc</text>
+<text x="415.277512" y="173.158879" text-anchor="end" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">Yc</text>
+<text x="415.277512" y="173.158879" text-anchor="end" font-size="19" font-weight="bold" fill="#71818b">Yc</text>
+<text x="194.539497" y="210.092918" text-anchor="end" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">U</text>
+<text x="194.539497" y="210.092918" text-anchor="end" font-size="19" font-weight="bold" fill="#b94b43">U</text>
+<text x="194.539497" y="672.646078" text-anchor="end" font-size="19" font-weight="bold" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round" aria-hidden="true">V</text>
+<text x="194.539497" y="672.646078" text-anchor="end" font-size="19" font-weight="bold" fill="#b94b43">V</text>
+<text x="46" y="123" text-anchor="start" font-size="22" fill="#153a46" font-weight="bold">材料截面与包络线</text>
+<text x="797" y="125" text-anchor="start" font-size="23" fill="#153a46" font-weight="bold">几何参考域</text>
+<path d="M799 158 H839" stroke="#2367a9" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 5"/>
+<text x="856" y="164" text-anchor="start" font-size="22" fill="#2367a9" font-weight="bold">AABB · 轴对齐框</text>
+<text x="856" y="192" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">78.33 × 92.25 mm</text>
+<path d="M799 227 H839" stroke="#a76519" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="856" y="233" text-anchor="start" font-size="22" fill="#a76519" font-weight="bold">OBB · 最小面积定向框</text>
+<text x="856" y="260" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">95.44 × 67.24 mm</text>
+<text x="856" y="287" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">θ = 44.57°</text>
+<path d="M799 323 H839" stroke="#7845a5" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<text x="856" y="329" text-anchor="start" font-size="22" fill="#7845a5" font-weight="bold">凸包</text>
+<text x="856" y="357" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">A = 4405.72 mm²</text>
+<text x="856" y="384" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">P = 267.59 mm</text>
+<path d="M797 407 H1169" stroke="#c8dadd" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M799 439 H839" stroke="#086d69" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="856" y="445" text-anchor="start" font-size="22" fill="#086d69" font-weight="bold">材料截面</text>
+<text x="856" y="472" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">A = 500.00 mm²</text>
+<text x="856" y="499" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">凸包填充率 = 11.35%</text>
+<path d="M797 522 H1169" stroke="#c8dadd" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="797" y="551" text-anchor="start" font-size="23" fill="#153a46" font-weight="bold">中心与轴线</text>
+<circle cx="811" cy="576" r="4" fill="white" stroke="#2367a9" stroke-width="2"/>
+<text x="830" y="582" text-anchor="start" font-size="20" fill="#2367a9" font-weight="bold">Cₐ</text>
+<text x="873" y="582" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">AABB 中心</text>
+<circle cx="811" cy="604" r="4" fill="white" stroke="#a76519" stroke-width="2"/>
+<text x="830" y="610" text-anchor="start" font-size="20" fill="#a76519" font-weight="bold">Cₒ</text>
+<text x="873" y="610" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">OBB 中心</text>
+<circle cx="811" cy="632" r="4" fill="#b94b43" stroke="#b94b43" stroke-width="2"/>
+<text x="830" y="638" text-anchor="start" font-size="20" fill="#b94b43" font-weight="bold">G</text>
+<text x="873" y="638" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">材料形心</text>
+<path d="M799 669 H839" stroke="#71818b" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4 2 4"/>
+<text x="856" y="675" text-anchor="start" font-size="22" fill="#71818b" font-weight="bold">形心轴</text>
+<path d="M799 704 H839" stroke="#b94b43" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 5"/>
+<text x="856" y="710" text-anchor="start" font-size="22" fill="#b94b43" font-weight="bold">惯性主轴</text>
+<text x="856" y="737" text-anchor="start" font-size="20" fill="#153a46" font-weight="normal">U: -41.61°</text>
+</g></svg>

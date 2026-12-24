@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="400" viewBox="0 0 1120 400" role="img"><title>V 形斜肋：骨架与材料截面包围盒</title>
+<rect width="1120" height="400" rx="12" fill="#f4f9f9"/>
+<g font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif">
+<path d="M176.5029 80.2485 L280.0000 287.2426 L383.4971 80.2485 L366.5029 71.7515 L280.0000 244.7574 L193.4971 71.7515 Z" stroke="#086d69" stroke-width="1" fill="#acd9d3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185.0000 76.0000 L280.0000 266.0000 L375.0000 76.0000" stroke="#153a46" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="185" y="76" width="190" height="190" rx="0" fill="none" stroke="#347bc3" stroke-dasharray="6 5" stroke-width="2"/>
+<rect x="176.5029416855008" y="71.75147084275042" width="206.99411662899843" height="215.49117494349758" rx="0" fill="none" stroke="#a76519" stroke-dasharray="7 4" stroke-width="2"/>
+<text x="280" y="32" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">肋厚 = 1 mm</text>
+<text x="280" y="340" text-anchor="middle" font-size="20" fill="#a76519" font-weight="bold">截面最低 Y = −1.118034 mm</text>
+<path d="M728.0059 84.4971 L840.0000 308.4853 L951.9941 84.4971 L918.0059 67.5029 L840.0000 223.5147 L761.9941 67.5029 Z" stroke="#086d69" stroke-width="1" fill="#acd9d3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745.0000 76.0000 L840.0000 266.0000 L935.0000 76.0000" stroke="#153a46" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="745" y="76" width="190" height="190" rx="0" fill="none" stroke="#347bc3" stroke-dasharray="6 5" stroke-width="2"/>
+<rect x="728.0058833710016" y="67.50294168550079" width="223.9882332579968" height="240.98234988699522" rx="0" fill="none" stroke="#a76519" stroke-dasharray="7 4" stroke-width="2"/>
+<text x="840" y="32" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">肋厚 = 2 mm</text>
+<text x="840" y="340" text-anchor="middle" font-size="20" fill="#a76519" font-weight="bold">截面最低 Y = −2.236068 mm</text>
+<path d="M55 375 H90" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="99" y="381" text-anchor="start" font-size="17" fill="#153a46" font-weight="normal">骨架轴对齐包围盒（AABB）</text>
+<path d="M473 375 H508" stroke="#a76519" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="517" y="381" text-anchor="start" font-size="17" fill="#153a46" font-weight="normal">截面轴对齐包围盒（AABB）</text>
+<rect x="910" y="365" width="25" height="15" rx="0" fill="#acd9d3" stroke="#086d69" />
+<text x="943" y="381" text-anchor="start" font-size="17" fill="#153a46" font-weight="normal">材料截面</text>
+</g></svg>

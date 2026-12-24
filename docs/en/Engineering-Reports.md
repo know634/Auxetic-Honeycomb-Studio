@@ -15,9 +15,9 @@ These A4 PDFs were exported from Desktop 1.1.2 after the calculation finished. O
 
 ![012 in Desktop](../../assets/views/properties012-EN.png)
 
-In [Cell Studio](Cell-Studio.md), choose paper, half edges and a 3 × 3 array. Set the centreline radius to 5 mm, half-rib to 12.5 mm, wall to 1.5 mm and depth to 25 mm. The first contact lies above the horizontal. In the properties window choose the array. Select a row to read its formula and substitution. Match the preview and the final values before choosing the detailed report.
+In [Cell Studio](Cell-Studio.md), choose the literature preset (paper), half-rib boundary termination (half) and a 3 × 3 array. Set the centreline radius to 5 mm, half-rib to 12.5 mm, wall to 1.5 mm and depth to 25 mm. The horizontal repeat contact lies above the ring centre. In the properties window choose the array. Select a row to read its formula and substitution. Match the preview and the final values before choosing the detailed report.
 
-The array has 38 holes and net area 2443.176146 mm². Dividing by the array AABB gives 18.2668%. The periodic calculation uses 135.732008 mm² inside 627.868418 mm², giving 21.6179%. The isolated cell area of 147.650442 mm² belongs to another scope.
+The array has 38 holes and net area 2443.176146 mm². Dividing by the array axis-aligned bounding box (AABB) area gives 18.2668%. The periodic calculation uses 135.732008 mm² inside 627.868418 mm², giving 21.6179%. The isolated cell area of 147.650442 mm² belongs to another scope.
 
 ## 033 · Check a volume
 

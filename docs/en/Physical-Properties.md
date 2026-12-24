@@ -38,7 +38,7 @@ Volume is 7804.508709 mm³ and exposed area is 14258.212664 mm². Specific surfa
 
 ## Which centre and which axis?
 
-The AABB follows global axes. Its centre bisects the extreme coordinates. The OBB minimizes rectangle area over orientations. The centroid G weights every material patch by area. For first moments in mm³ referred to the original axes,
+The axis-aligned bounding box (AABB) follows global axes. Its centre bisects the extreme coordinates. The minimum-area oriented bounding box (OBB) minimizes rectangle area over orientations. The centroid G weights every material patch by area. For first moments in mm³ referred to the original axes,
 
 $$
 Q_x=\int_A y\,dA=A\bar y,\qquad Q_y=\int_A x\,dA=A\bar x .

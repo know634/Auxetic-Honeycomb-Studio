@@ -1,24 +1,30 @@
-# Repository documentation update · 2026-12-24
+# Desktop 1.1.4 · Public documentation and example provenance
 
-Baseline: `4997f50d79efa062f59c25d1cf65137e5fe5339a` (`main`). Desktop 1.1.4 · Library38 2.7.1 · Research companion 1.1.0.
+[English home](../README.md) · [中文首页](../README.zh-CN.md) · [Changelog / 更新记录](../CHANGELOG.md)
 
-## Scope / 范围
+## Research materials / 研究资料
 
-- Bilingual product navigation and guides, focused on mechanical metamaterials; specialized design, characterization, manufacture and supported simulation workflows.
-- Five generated SVG illustrations (including the replacement section publication layout). Rebuild with `python tools/draw_readme_diagrams.py` (standard library; documentation graphics only, not the Desktop geometry kernel).
-- Actual 1.1.4 project and analysis exports in [examples/geometry-editor](../examples/geometry-editor/README.md), plus archived 1.1.3 screenshots and 1.1.4 offscreen captures.
-- No changes to the research archive, citation, Library38 catalogue or its geometric images. Only the Desktop version heading in LICENSING.md changed; pricing and terms are unchanged.
+The public repository describes AHS as dedicated software for mechanical metamaterials research, complementing existing CAD, CAE and manufacturing tools. It includes bilingual guides, explanatory vector diagrams, actual Desktop example outputs and public research verification. The Windows Desktop application and engineering source are licensed separately.
 
-中英文入口与专题围绕力学超材料研究工作流更新，新增代码生成的五份 SVG、实际工程及分析导出、存档截图。科研归档、引用、构型库及授权条款保持不变。图件生成脚本仅用于文档，不含桌面版几何内核。
+公开仓库围绕力学超材料研究提供双语指南、科研示意图、桌面版实际产物和公开复核资料。AHS 与既有 CAD、CAE 和制造软件协同使用；Windows 桌面程序及工程源码需单独授权。
 
-## Validation / 验证
+- Desktop 1.1.4 · Library38 2.7.1 · [Research companion 1.1.0 / 研究复核配套](../verification/README.md)
+- [Graded cellular specimen, actual editable project and analysis drawings / 梯度胞元试件、实际工程及分析图](../examples/geometry-editor/README.md)
+- [Geometric verification and evidence limits / 几何复核内容及证据边界](en/Verification.md) · [中文](zh-CN/Verification.md)
 
-- All repository-relative Markdown links and Markdown anchor references checked; all PNGs decode and SVGs parse. Five new SVGs regenerate deterministically and were rendered for visual inspection.
-- Public `verification/check.py`, `section_check.py` and 36 unittest tests ran successfully; no research files modified.
-- Sample DXF read back with ezdxf: audit clean, R2018/mm, 12 closed section loops, independent analysis layers, three native centre POINT entities. Independent contour integration: area 500.000000509 mm²; hull area 4405.722729223 mm²; hull perimeter 267.586871632 mm. Non-coincident envelopes and centres in a trimmed re-entrant patch; publication layout derived from the original vector export.
-- Sample SVG parsed: section, envelope and axis groups; editable original vector text with Times New Roman declaration. Project contains six independent instance multipliers.
-- Base archive checksum discrepancy: `verification/README.md` already differs from its SHA256SUMS entry at the pinned commit; the other 18 entries match. Both original README and original manifest are preserved byte-for-byte. See [verification guide](en/Verification.md).
+## Figures and evidence / 图件与证据
 
-公开复核 36 项测试通过，内部链接/锚点、图件、示例工程倍率、实际 SVG 图层和 DXF 实体读回均检查。科研归档 README 在原基线已有摘要差异，其余 18 项一致，原归档及清单均保留。未重新核验外部站点可用性、目标 Windows CAD 交互、实际加工或 Abaqus 求解；不将本次资料验证等同于软件全面回归或力学性能验证。
+Five explanatory diagrams have English and Chinese editions. The array and rib-thickness diagrams illustrate mathematical design relationships; the graded-specimen analysis diagram is composed from the original exported SVG geometry. They can be regenerated offline with Python 3.10 or newer using `python tools/draw_readme_diagrams.py`; this script is for explanatory graphics, not a substitute for Desktop geometry construction.
 
-This is a documentation update, not a Desktop distribution. The ZIP excludes Git metadata; the maintainer handles local overwrite, commit and push.
+五组说明图件提供中英文版本。阵列和肋厚图解释可控几何变量与数学关系；梯度试件截面分析图采用原始 SVG 导出的实际几何。图件可通过 Python 3.10 及以上离线重新生成，不含桌面版几何构造能力。
+
+The sample DXF was previously checked for R2018 format, millimetre units, 12 closed section loops, independent analysis layers and three native centre POINT entities. Independent contour integration gave a material area of 500.000000509 mm², convex hull area of 4405.722729223 mm² and hull perimeter of 267.586871632 mm. The original vector files and project are retained unchanged.
+
+示例 DXF 已有格式、单位、12 条闭合截面轮廓、独立分析图层及三个原生中心点实体的核验记录。独立轮廓积分得到材料净面积 500.000000509 mm²、凸包面积 4405.722729223 mm² 和凸包周长 267.586871632 mm。原始工程及导出文件保持原样。
+
+The refreshed Desktop 1.1.4 editor screenshots show the updated rib-thickness controls and array equation displays. Other versioned screenshots and PDF samples remain historical records. The new captures were made in Linux/Qt offscreen; Times New Roman is preferred in the software, with a local serif fallback where unavailable. The figures do not establish Windows CAD interaction, manufactured specimen performance or Abaqus solver results.
+
+更新后的 Desktop 1.1.4 几何编辑器截图展示肋厚控制与阵列公式；其他明确标注版本的截图与 PDF 样例仍为对应版本的记录。新截图来自 Linux/Qt 离屏环境；软件优先使用 Times New Roman，缺少字体时使用本地衬线字体回退。图件不构成 Windows CAD 交互、加工性能或 Abaqus 求解结果的验证。
+
+The published research archive and citation files remain unchanged. The archived README has a known checksum discrepancy against the original manifest; the other 18 listed files previously matched. [Citation and verification guidance / 引用及复核说明](zh-CN/Verification.md).
+

@@ -30,7 +30,7 @@ $$
 
 For r = 10, ℓ = 20 mm and u = (1, 0), A ≈ (4.47214, −8.94427) mm and T₂ ≈ (22.36068, 38.72983) mm. The bearing relative to u is arctan(r/ℓ) = 26.565°. The panel uses its own reference θ = arctan(ℓ/r) − 30° = 33.435°.
 
-The lower contact above belongs to the legacy example. For the upper contact in the [paper preset](Engineering-Reports.md), change the sign of the term in J. See [section integrals](Physical-Properties.md) for the next step.
+The construction illustrated above places the horizontal repeat contact below the ring centre. The [calculation report](Engineering-Reports.md) uses the literature preset (paper), which places this contact above the centre; reverse the sign of the term in J to obtain that direction. See [section integrals](Physical-Properties.md) for the next step.
 
 ## 006 · fixed endpoints
 

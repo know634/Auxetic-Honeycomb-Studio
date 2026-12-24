@@ -2,9 +2,9 @@
 
 [English](README.md) · **Desktop 1.1.4** · Windows x64 · Library38 2.7.1 · 研究复核配套 1.1.0
 
-**专注力学超材料。** 从胞元几何设计、结构构造、几何表征到试件制备与仿真建模，接入研究者已有的 CAD、制造和 Abaqus/CAE 工作流。
+**专注力学超材料研究。** 从参数化胞元设计、梯度结构构造和几何表征出发，辅助制备试件、建立压缩仿真模型及整理研究图件。
 
-AHS 是一款伴随式工业软件（Attached Industrial Software）：不替代通用 CAD、CAE 或切片软件，只为力学超材料研究提供专业能力。一个垂直领域，广度优先，深度渐进。
+AHS 的产品理念是**伴随式工业软件（Attached Industrial Software）**：为力学超材料研究提供专用工具，并通过工程文件、矢量图、实体模型和脚本与研究者现有的 CAD、CAE 及增材制造工作流协同使用，而不是替代这些软件。
 
 ![AHS 六手性点阵从中心线到实体，琥珀色标出中心圆环](assets/cover.png)
 
@@ -17,31 +17,31 @@ AHS 是一款伴随式工业软件（Attached Industrial Software）：不替代
 
 仓库提供图解指南、计算书样例和可运行的研究复核程序。Windows 桌面软件及工程源码[单独授权](LICENSING.md)。
 
-## 一个研究领域 · 三大工作台
+## 面向力学超材料研究的三大工作台
 
-![01 可送受支持试件到 02。01 与 03 均可表征和制造导出，02 也可独立读取 CSV。](assets/diagrams/research-workflow.svg)
+![力学超材料工作流：参数化胞元、自定义结构、几何表征、制造交换及受支持的压缩建模](assets/diagrams/research-workflow-ZH.svg)
 
-- **01 [Cell Studio](docs/zh-CN/Cell-Studio.md)**　调整胞元参数，检查有限阵列。把支持的试件与压板一起送入 02。
-- **02 [Simulation Studio](docs/zh-CN/Simulation-Studio.md)**　配置压缩模型，也可单独读入结果 CSV。
-- **03 [Geometry Editor](docs/zh-CN/Geometry-Editor.md)**　自由替边、绘制平面零件。01 与 03 都可测量和制造导出。03 的自定义几何需另行准备仿真模型。
+- **01 [Cell Studio · 胞元工作台](docs/zh-CN/Cell-Studio.md)**　选择经典构型、调整几何参数、构造有限阵列，准备受支持的压缩试件与压板装配。
+- **02 [Simulation Studio · 仿真工作台](docs/zh-CN/Simulation-Studio.md)**　为受支持的试件配置 Abaqus/CAE 压缩建模及后处理脚本，也可独立读取 CSV 结果。
+- **03 [Geometry Editor · 几何编辑器](docs/zh-CN/Geometry-Editor.md)**　编辑胞元肋形、构造梯度阵列及自定义平面结构。与胞元工作台一样，可进行几何表征与制造导出；自定义几何的仿真模型需在外部 CAE 中另行准备。
 
-## Library38 · 从一个切点到一件试样
+## Library38 · 38 种参数化胞元
 
 [![Library38 八组构型，32 种平面与 6 种空间几何](assets/library.png)](docs/zh-CN/Library38.md)
 
 **Library38 v2.7.1** 按几何特征分为八组，38 个编号下共有 60 套预设。点击上图看尺寸、复画依据和脚本支持范围。仅凭构型外观无法判定负泊松比。
 
-以 [012 六手性蜂窝](docs/zh-CN/Library38.md#012) 为例，改变圆环半径，切点和周期距离会一起移动。旧例 S1 的半径为 10 mm，半肋长 20 mm，水平首切点在下方。封面另取六边形范围，用整肋展示连接关系。
+以 [012 六手性蜂窝](docs/zh-CN/Library38.md#012) 为例，改变圆环半径，切点和周期距离会一起移动。下图采用半径 10 mm、半肋长 20 mm 的六手性构型，水平周期方向的切点位于圆心下方，用于说明切线和周期向量的关系。
 
-[![012 旧例的下方切点、切线倾角和周期向量](assets/diagrams/basis012.svg)](docs/zh-CN/Derivations.md)
+[![012 六手性蜂窝的切点、切线倾角和周期向量](assets/diagrams/basis012.svg)](docs/zh-CN/Derivations.md)
 
-## 查看物理属性，带走计算过程
+## 几何表征与可复核计算书
 
-**012 · 论文预设**　这次水平首切点在上方。取半径 r = 5、半肋 ℓ = 12.5、壁厚 t = 1.5、深度 d = 25 mm，生成 3 × 3 阵列，边界选 half。打开物理属性，从当前胞元切到阵列，点选指标查看公式、数值代入和单位。
+**012 · 六手性蜂窝，论文预设。** 取圆环中心线半径 5 mm、半肋长 12.5 mm、肋厚 1.5 mm、拉伸深度 25 mm，水平周期方向的切点位于圆心上方。生成 3 × 3 有限阵列，边界选择半肋收口（half）。在物理属性窗口选择阵列，点选指标即可查看公式、输入数值及单位。
 
 ![Desktop 1.1.2 的 012 有限阵列精算结果](assets/views/properties012-ZH.png)
 
-阵列有 **38 个孔**。以阵列的轴对齐包围盒为参考，材料占 **18.2668%**。换到周期域，得到 **21.6179%**。差异从何而来？换一个能逐条数清共壁的正方格就容易理解了。
+阵列有 **38 个孔**。以阵列的轴对齐包围盒为参考，材料占 **18.2668%**。以单个周期重复域为参考，材料占比为 **21.6179%**。参考域与边界收口不同，材料占比也不同。下方正方格算例展示这一差异。
 
 ![002 同一节距与壁厚下，孤立、周期和有限阵列的三种材料占比](assets/diagrams/square002.svg)
 
@@ -58,58 +58,58 @@ AHS 是一款伴随式工业软件（Attached Industrial Software）：不替代
 
 <a id="desktop-highlights"></a>
 
-## Desktop 1.1.4 · 构造梯度胞元结构
+## Desktop 1.1.4 · 构造和表征梯度胞元结构
 
 ### Super Array 超级阵列 — 不必逐个重画胞元
 
-[![代码绘制的直线、环形和 UV 阵列变肋厚示意](assets/diagrams/super-array.svg)](docs/zh-CN/Geometry-Editor.md#super-array)
+[![直线、环形、二维阵列的肋厚梯度设计](assets/diagrams/super-array-ZH.svg)](docs/zh-CN/Geometry-Editor.md#super-array)
 
-直线、环形阵列使用实例倍率；UV 阵列将行列倍率相乘，也可直接设定倍率矩阵。研究者可以制备可控厚度梯度的几何变体，供后续独立实验或仿真比较。直线与正交 UV 支持按真实截面投影自适应排布；包络相接不等于材料必然连通。
+直线、环形阵列可以为每个重复胞元指定肋厚倍率。二维阵列（UV，以 U、V 两个平移向量定义排布方向）支持行列倍率相乘，也可逐项指定倍率矩阵。研究者可制备肋厚梯度不同、胞元中心线尺寸保持一致的试件设计，用于后续实验或仿真比较。直线及正交二维阵列支持依据实际材料截面投影自适应排布；相邻包络接触不代表材料已经连通。
 
-### 层级肋厚 — 从一根肋到一整套梯度结构
+### 独立调节肋厚，构造梯度试件
 
-[![层级累乘算例：原子 2 mm，基础倍率 1.5，三个实例倍率 0.5/1/1.5，外组倍率 2，得到 3/6/9 mm](assets/diagrams/rib-hierarchy.svg)](docs/zh-CN/Geometry-Editor.md#rib-thickness)
+[![基础肋单元 2 mm，单肋倍率 1.5、胞元倍率 0.5/1/1.5、整体倍率 2，得到实际肋厚 3/6/9 mm](assets/diagrams/rib-hierarchy-ZH.svg)](docs/zh-CN/Geometry-Editor.md#rib-thickness)
 
-绝对肋厚只属于原子肋，每个适用层级仅持有自己的无量纲倍率。实际肋厚等于原子绝对肋厚乘以路径中的全部倍率，取消隐式全局肋厚及继承。可独立修改单肋、实例或整个阵列，而不缩放骨架。这样能为梯度胞元结构提供独立可控的几何变量，但不能仅凭几何预测等效力学性能。
+每根基础肋单元都有独立的绝对肋厚与无量纲肋厚倍率；胞元组和阵列整体也可分别设置倍率。实际肋厚等于基础肋单元的绝对肋厚乘以自身及所属各层组的倍率。无需缩放骨架，就能控制单肋厚度、胞元之间的梯度和整体厚度，为力学性能对比研究提供可控的几何输入。
 
-[![Desktop 1.1.4 · 阵列大组的独立倍率及 AABB 九点吸附标记](assets/views/editor114/group.png)](examples/geometry-editor/README.md)
+[![Desktop 1.1.4 · 选中梯度阵列整体后显示肋厚倍率和骨架包围盒捕捉点](assets/views/editor114/group-ZH.png)](examples/geometry-editor/README.md)
 
 ### 真实截面边界 — 度量材料，而不只是骨架
 
-![代码绘制的 V 形斜肋算例：骨架不变，而加厚后材料尖角超出骨架框](assets/diagrams/section-boundary.svg)
+![V 形斜肋的骨架与实际材料边界对比：材料尖角随肋厚增大而外伸](assets/diagrams/section-boundary-ZH.svg)
 
-骨架 AABB 用于定位与九点吸附；截面 AABB 基于实际成壁边界，包含尖角外伸。凸包面积、周长、填充率，以及 AABB、OBB、形心与惯性主轴，为有限试件提供不同几何参考域。参考域选择取决于研究问题。[阅读几何定义](docs/zh-CN/Physical-Properties.md#section-envelopes)。
+轴对齐包围盒（AABB）可用于骨架定位与九点捕捉；截面 AABB 基于实际材料外边界，包含斜接尖角外伸。最小面积定向包围盒（OBB）与凸包提供不同的几何参考域，形心与惯性主轴描述材料分布。可根据研究目的比较面积、周长、填充率和截面惯性矩。[阅读几何定义](docs/zh-CN/Physical-Properties.md#section-envelopes)。
 
 ### 分析图接入 CAD 与科研排版
 
-[![基于 AHS 1.1.4 真实导出数据的科研排版图：框线、中心与轴线清晰区分](assets/diagrams/graded-envelope-example.svg)](examples/geometry-editor/GE-114-section.svg)
+[![六个内凹胞元的截面分析：区分 AABB、OBB、凸包、各中心及主轴](assets/diagrams/graded-envelope-example-ZH.svg)](examples/geometry-editor/GE-114-section.svg)
 
 | Desktop 1.1.4 实际样例 | 二次使用 |
 |---|---|
-| [可编辑的梯度 UV 工程](examples/geometry-editor/GE-114-super-array.auxjson) | 在 1.1.4 画板打开，独立调整原子或实例。 |
+| [可编辑的梯度 UV 工程](examples/geometry-editor/GE-114-super-array.auxjson) | 在几何编辑器打开，独立调整单根肋或胞元实例。 |
 | [分析 SVG](examples/geometry-editor/GE-114-section.svg) | 矢量截面、选定分析线与可编辑标注，用于科研配图。 |
 | [分析 DXF](examples/geometry-editor/GE-114-section.dxf) | 1:1 mm 世界坐标、闭合轮廓、有名图层和原生 POINT 中心点，交给 CAD 二次编辑。 |
 | [算例说明和实机截图](examples/geometry-editor/README.md) | 实际产物、参数、几何读数与验证边界。 |
 
 缩放、偏移和加工细化继续交由 CAD，割缝及刀路规划交由 CAM。分析 DXF 含辅助几何，**不能直接视为上机切割文件**。制造导出仍为独立入口。[查看格式说明](docs/zh-CN/Export-Formats.md#analysis-export)。
 
-## 换一条肋，再成壁
+## 定制肋形与试件几何导出
 
-在 [006 换肋示例](docs/zh-CN/Geometry-Editor.md)中，用一段正弦波替换直线，配好对边，再排成 3 × 3。选中骨架即可读长度和框尺寸。要真正绘制边界，可生成 AABB、OBB 或凸包线组。新线组也会参与成壁。
+在 [006 内凹六边形示例](docs/zh-CN/Geometry-Editor.md)中，将一对相对直肋替换为正弦曲线并匹配周期接缝，再构造 3 × 3 阵列。根据给定肋厚生成真实材料截面，并以指定深度拉伸为实体。
 
 ![006 同一阵列的骨架、成壁截面与拉伸实体](assets/makewall.png)
 
-MakeWall 摘要统计全图。「查看截面物理属性」可以单独取出选区，临时调整壁厚、深度和密度。试算不回写，等更新提示消失后再读新值。
+MakeWall 成壁功能统计整个画布的材料截面。「查看截面物理属性」还支持对选定结构临时调整肋厚、深度和密度，比较不同几何方案而不改变原工程。等待计算完成后即可读取结果。
 
 ![006 换肋截面的九个孔、形心和主轴](assets/diagrams/section006.svg)
 
 壁厚 1.2 mm、深度 10 mm 时，一个区域内有九个孔。净面积 **780.450871 mm²**，内外轮廓总长 **1269.731092 mm**，尚未计入割缝补偿和空行程。形心位于 (25, 30) mm，较大主矩对应的轴角为 −52.20256°。拉伸体积 **7804.508709 mm³**。
 
-[选择制造格式](docs/zh-CN/Export-Formats.md)　DXF 用于 CAD 线框与轮廓，SVG 用于矢量图，STEP 交换实体，STL 交给切片软件。既有制造导出与分析导出分离。[033 读回对比](docs/zh-CN/Verification.md)展示了网格分辨率对体积的影响。
+[选择制造格式](docs/zh-CN/Export-Formats.md)　DXF 用于 CAD 线框与轮廓，SVG 用于矢量图，STEP 交换实体，STL 交给切片软件。制造几何与包含辅助分析线的分析图分别导出。[033 读回对比](docs/zh-CN/Verification.md)展示了网格分辨率对体积的影响。
 
 ## 在 Abaqus/CAE 中建立压缩模型
 
-**005 · 双箭头，12 × 8。** 回到 Cell Studio 制备受支持的试件。在 02 检查部件、[材料与截面](docs/zh-CN/Material-Library.md)、装配、分析步、相互作用、载荷和网格。60 套预设中有 49 套可生成候选 Pre 脚本，另有 4 套理想铰与 7 套空间杆系需另行建模。
+**005 · 双箭头，12 × 8。** 在 Cell Studio 中准备具有 12 列、8 行胞元的压缩试件。在 02 检查部件、[材料与截面](docs/zh-CN/Material-Library.md)、装配、分析步、相互作用、载荷和网格。60 套预设中有 49 套可生成 Abaqus/CAE 前处理建模脚本（Pre），另有 4 套理想铰与 7 套空间杆系需另行建模。
 
 ![005 试件在 Simulation Studio 1.1.2 中的材料配置](assets/views/simulation005-ZH.png)
 
@@ -119,9 +119,9 @@ MakeWall 摘要统计全图。「查看截面物理属性」可以单独取出�
 
 **独立示例 · 2 × 2 合成数据。** [练习读入 CSV](docs/zh-CN/Simulation-Studio.md)，核对力的符号和功。示例曲线使用合成数据，不能用于评价上方 12 × 8 模型的响应。
 
-## AI for Science
+## AI for Science · 可复核的几何研究
 
-让助手画一个双箭头，怎样知道坐标来自算法？[用 005 和 010 做一次实验](docs/zh-CN/AI-assisted-Development.md)，在授权范围内调用项目构造函数，检查水平节距和圆弧切点。日常使用无需接入大模型。
+AHS 以确定性参数化几何算法为基础，日常运行无需大模型。[AI 辅助研究示例](docs/zh-CN/AI-assisted-Development.md)展示如何检查双箭头胞元的节距变化和三手性胞元的切点关系。研究者也可利用公开坐标与公式独立复算，不必获得桌面源码。
 
 <a id="guides"></a>
 
@@ -146,7 +146,7 @@ python section_check.py
 python -m unittest discover -v
 ~~~
 
-[V1–V10 的验证范围](docs/zh-CN/Verification.md)　归档 README 保留发布前的引用提示，引用本次修订请使用下方正式 DOI。
+[查看十项几何核验的内容与证据边界（V1–V10）](docs/zh-CN/Verification.md)。下方 DOI 对应正式发布的 1.1.0 方法报告。
 
 Genrong Xu (2026). *Auxetic Honeycomb Studio: An Integrated Framework for Parametric Design, Geometric Verification, and Computational Modeling of Cellular Structures*. [Methods report v1.1.0](https://doi.org/10.5281/zenodo.25510373) · [CITATION.cff](CITATION.cff)
 

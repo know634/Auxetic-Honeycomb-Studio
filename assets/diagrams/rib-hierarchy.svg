@@ -1,33 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="370" viewBox="0 0 1120 370" role="img"><title>Recursive rib thickness model: 2 mm × 1.5 × instance ratio × 2</title>
-<rect width="1120" height="370" rx="12" fill="#f4f9f9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="432" viewBox="0 0 1120 432" role="img"><title>Control rib thickness at rib, cell and array levels</title>
+<rect width="1120" height="432" rx="12" fill="#f4f9f9"/>
 <g font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif">
-<rect x="404" y="16" width="312" height="61" rx="8" fill="#086d69" stroke="#086d69" />
-<text x="560" y="41" text-anchor="middle" font-size="20" fill="white" font-weight="bold">Super Array / parent group</text>
-<text x="560" y="65" text-anchor="middle" font-size="20" fill="white" font-weight="normal">r = 2.0</text>
-<path d="M560 77 V96 H190 V113 M560 96 V113 M560 96 H930 V113" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="45" y="113" width="290" height="46" rx="8" fill="white" stroke="#c8dadd" />
-<text x="190" y="143" text-anchor="middle" font-size="21" fill="#086d69" font-weight="bold">Instance group  ·  r = 0.5</text>
-<path d="M190 159 V177" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="45" y="177" width="290" height="58" rx="8" fill="white" stroke="#c8dadd" />
-<text x="190" y="201" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Atom  ·  t₀ = 2 mm</text>
-<text x="190" y="224" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">r = 1.5</text>
-<path d="M100 260 H280" stroke="#086d69" stroke-width="12.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="190" y="307" text-anchor="middle" font-size="25" fill="#086d69" font-weight="bold">t = 3 mm</text>
-<rect x="415" y="113" width="290" height="46" rx="8" fill="white" stroke="#c8dadd" />
-<text x="560" y="143" text-anchor="middle" font-size="21" fill="#086d69" font-weight="bold">Instance group  ·  r = 1</text>
-<path d="M560 159 V177" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="415" y="177" width="290" height="58" rx="8" fill="white" stroke="#c8dadd" />
-<text x="560" y="201" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Atom  ·  t₀ = 2 mm</text>
-<text x="560" y="224" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">r = 1.5</text>
-<path d="M470 260 H650" stroke="#086d69" stroke-width="24.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="560" y="307" text-anchor="middle" font-size="25" fill="#086d69" font-weight="bold">t = 6 mm</text>
-<rect x="785" y="113" width="290" height="46" rx="8" fill="white" stroke="#c8dadd" />
-<text x="930" y="143" text-anchor="middle" font-size="21" fill="#086d69" font-weight="bold">Instance group  ·  r = 1.5</text>
-<path d="M930 159 V177" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="785" y="177" width="290" height="58" rx="8" fill="white" stroke="#c8dadd" />
-<text x="930" y="201" text-anchor="middle" font-size="20" fill="#153a46" font-weight="bold">Atom  ·  t₀ = 2 mm</text>
-<text x="930" y="224" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">r = 1.5</text>
-<path d="M840 260 H1020" stroke="#086d69" stroke-width="36.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="930" y="307" text-anchor="middle" font-size="25" fill="#086d69" font-weight="bold">t = 9 mm</text>
-<text x="560" y="350" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">The centreline is unchanged; only the section thickness is multiplied.</text>
+<rect x="379" y="18" width="362" height="63" rx="8" fill="#086d69" stroke="#086d69" />
+<text x="560" y="44" text-anchor="middle" font-size="23" fill="white" font-weight="bold">Entire array</text>
+<text x="560" y="68" text-anchor="middle" font-size="20" fill="white" font-weight="normal">k₃ = 2.0</text>
+<path d="M560 81 V103 H190 V119 M560 103 V119 M560 103 H930 V119" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="119" width="296" height="48" rx="8" fill="white" stroke="#c8dadd" />
+<text x="190" y="149" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">Cell 1  ·  k₂ = 0.5</text>
+<path d="M190 167 V185" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="185" width="296" height="76" rx="8" fill="white" stroke="#c8dadd" />
+<text x="190" y="214" text-anchor="middle" font-size="22" fill="#153a46" font-weight="bold">Individual rib</text>
+<text x="190" y="242" text-anchor="middle" font-size="20" fill="#153a46" font-weight="normal">t₀ = 2 mm   ·   k₁ = 1.5</text>
+<rect x="96" y="285.0" width="188" height="12.0" rx="0" fill="#086d69" stroke="#086d69" />
+<path d="M96 291 H284" stroke="white" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="190" y="339" text-anchor="middle" font-size="27" fill="#086d69" font-weight="bold">t = 3 mm</text>
+<rect x="412" y="119" width="296" height="48" rx="8" fill="white" stroke="#c8dadd" />
+<text x="560" y="149" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">Cell 2  ·  k₂ = 1</text>
+<path d="M560 167 V185" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="412" y="185" width="296" height="76" rx="8" fill="white" stroke="#c8dadd" />
+<text x="560" y="214" text-anchor="middle" font-size="22" fill="#153a46" font-weight="bold">Individual rib</text>
+<text x="560" y="242" text-anchor="middle" font-size="20" fill="#153a46" font-weight="normal">t₀ = 2 mm   ·   k₁ = 1.5</text>
+<rect x="466" y="279.0" width="188" height="24.0" rx="0" fill="#086d69" stroke="#086d69" />
+<path d="M466 291 H654" stroke="white" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="560" y="339" text-anchor="middle" font-size="27" fill="#086d69" font-weight="bold">t = 6 mm</text>
+<rect x="782" y="119" width="296" height="48" rx="8" fill="white" stroke="#c8dadd" />
+<text x="930" y="149" text-anchor="middle" font-size="22" fill="#086d69" font-weight="bold">Cell 3  ·  k₂ = 1.5</text>
+<path d="M930 167 V185" stroke="#347bc3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="782" y="185" width="296" height="76" rx="8" fill="white" stroke="#c8dadd" />
+<text x="930" y="214" text-anchor="middle" font-size="22" fill="#153a46" font-weight="bold">Individual rib</text>
+<text x="930" y="242" text-anchor="middle" font-size="20" fill="#153a46" font-weight="normal">t₀ = 2 mm   ·   k₁ = 1.5</text>
+<rect x="836" y="273.0" width="188" height="36.0" rx="0" fill="#086d69" stroke="#086d69" />
+<path d="M836 291 H1024" stroke="white" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="930" y="339" text-anchor="middle" font-size="27" fill="#086d69" font-weight="bold">t = 9 mm</text>
+<text x="560" y="378" text-anchor="middle" font-size="24" fill="#153a46" font-weight="bold">t = t₀ × k₁ × k₂ × k₃</text>
+<text x="560" y="406" text-anchor="middle" font-size="18" fill="#153a46" font-weight="normal">All k values are rib-thickness multipliers. The centreline is unchanged.</text>
 </g></svg>

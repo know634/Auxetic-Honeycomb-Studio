@@ -2,7 +2,7 @@
 
 # Simulation Studio · 005 Double Arrowhead
 
-Open `CAE-005-qs.auxjson` in Desktop for the 12 × 8 example. To change geometry, prepare a supported specimen in [01](Cell-Studio.md) and send it again. 49 of 60 presets support script generation. Four ideal-hinge and seven spatial-strut presets require separate modelling choices. See [coverage by ID](Library38.md).
+Open `CAE-005-qs.auxjson` in Desktop for the 12 × 8 example. To change geometry, prepare a supported specimen in [Cell Studio](Cell-Studio.md) and send it again. 49 of 60 presets support Abaqus/CAE preprocessing model-generation scripts. Four ideal-hinge and seven spatial-strut presets require separate modelling choices. See [coverage by ID](Library38.md).
 
 ![005 · 12 × 8 · Desktop 1.1.2](../../assets/views/simulation005-EN.png)
 
@@ -20,13 +20,13 @@ The current capture shows the 1.1.2 controls. Compare the [archived planar view 
 
 ## Keep each run together
 
-Export Pre and run it in Abaqus/CAE 2026. Keep the original script beside its model. The recorded example ends with a saved model of 135,360 + 612 + 612 = **136,584 elements**. Check the mesh, constraints and first contact, run a data check and submit the job yourself. Compare at least two mesh sizes and rates when studying sensitivity.
+Export the preprocessing model-generation script (Pre) and run it in Abaqus/CAE 2026. Keep the original script beside its model. The recorded example ends with a saved model of 135,360 + 612 + 612 = **136,584 elements**. Check the mesh, constraints and first contact, run a data check and submit the job yourself. Compare at least two mesh sizes and rates when studying sensitivity.
 
-Archived 1.0 workflow, V6. This capture documents model creation and saving only. [Evidence and limits](Verification.md)
+Desktop 1.0 model-creation record, check V6. This capture documents model creation and saving only. [Evidence and limits](Verification.md)
 
 ![005 · Abaqus/CAE](../../assets/views/cae.png)
 
-Generate Post from that Pre, run Post in Abaqus and select the matching ODB. Import the CSV in **08 Results**. Verify the job, step, reference points, time coverage and completion status independently. Check several raw samples against the ODB. A two-column XY file can also be plotted directly without inferring dimensions or units.
+Generate the post-processing script (Post) from the same preprocessing configuration, run it in Abaqus and select the matching job output database (ODB). Import the CSV in **08 Results**. Verify the job, step, reference points, time coverage and completion status independently. Check several raw samples against the ODB. A two-column XY file can also be plotted directly without inferring dimensions or units.
 
 For guided compression, δ = U3(lower) − U3(upper) − reference closure. Default closure is twice the per-side gap. With upper drive F = −RF3(upper), use ε = δ/H₀ and σ = F/(W × D), where W and D are initial gross width and depth. For free impact verify contact force separately.
 
