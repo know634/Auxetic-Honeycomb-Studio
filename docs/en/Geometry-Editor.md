@@ -16,7 +16,7 @@ Select a complete motif in Wire and choose **Super Array → Linear / Polar / UV
 |---|---|---|
 | [Preview](../../assets/views/editor114/linear.png) | [Preview](../../assets/views/editor114/polar.png) | [Preview](../../assets/views/editor114/uv.png) |
 
-These archived dialogs show the array capabilities introduced in 1.1.3. The entry and object model were unified in 1.1.4. The **[1.1.4 sample](../../examples/geometry-editor/README.md)** is a six-instance graded UV structure. The geometry is an input to material/structural research, not a measured response.
+These archived dialogs show the array capabilities introduced in 1.1.3. The entry and object model were unified in 1.1.4. The **[1.1.4 sample](../../examples/geometry-editor/README.md)** is a graded re-entrant patch trimmed to six instances from a skewed 3 × 3 UV array. The geometry is an input to material/structural research, not a measured response.
 
 <a id="rib-thickness"></a>
 

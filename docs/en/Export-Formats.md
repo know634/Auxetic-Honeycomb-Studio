@@ -21,7 +21,7 @@ Ordinary manufacturing geometry exports omit platens, annotations and constructi
 
 In 03 open **View Cross-section Properties**; after the final calculation, export SVG or DXF. The actual section and holes are always included. AABB, OBB, hull, centres, centroid and axes follow the selected overlays. Temporary calculations export their current final result, not modifications to the model.
 
-[![Actual analysis figure](../../assets/views/editor114/svg-preview.png)](../../examples/geometry-editor/GE-114-section.svg)
+[![Publication layout from the actual section export](../../assets/diagrams/graded-envelope-example.svg)](../../examples/geometry-editor/GE-114-section.svg)
 
 - **SVG:** vector paths, transparent background, editable text with Times New Roman font declaration and fallback. For publications and subsequent layout.
 - **DXF:** R2018, mm, original XY coordinates. Section and envelope loops are editable CAD polylines; AABB/OBB centres and centroid are native POINT entities. Analysis elements and annotations have separate named layers. TEXT uses an appropriate font style; the receiving CAD system must have the font.

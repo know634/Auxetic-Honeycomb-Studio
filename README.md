@@ -82,7 +82,7 @@ The skeleton AABB supports positioning and nine-point snapping. The section AABB
 
 ### Analysis drawings that continue into CAD and publication
 
-[![Actual 1.1.4 analytical section export, with independently selectable envelopes and axes](assets/views/editor114/svg-preview.png)](examples/geometry-editor/GE-114-section.svg)
+[![Publication layout from the actual AHS 1.1.4 section export: distinct envelopes, centres and axes](assets/diagrams/graded-envelope-example.svg)](examples/geometry-editor/GE-114-section.svg)
 
 | Actual Desktop 1.1.4 example | Reuse |
 |---|---|

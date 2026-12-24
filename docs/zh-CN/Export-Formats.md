@@ -21,7 +21,7 @@
 
 在 03 打开「查看截面物理属性」，精算结束后导出 SVG 或 DXF。真实截面及孔洞始终存在；AABB、OBB、凸包、相应中心、形心与轴线根据勾选输出。临时试算导出的是其最新精算结果，不修改画板。
 
-[![真实导出的分析图](../../assets/views/editor114/svg-preview.png)](../../examples/geometry-editor/GE-114-section.svg)
+[![基于真实导出数据的科研排版图](../../assets/diagrams/graded-envelope-example.svg)](../../examples/geometry-editor/GE-114-section.svg)
 
 - **SVG：** 矢量轮廓、透明底、可编辑文字，声明 Times New Roman 并提供后备字体，面向科研图件与二次排版。
 - **DXF：** R2018，mm 单位、原世界 XY 坐标。截面和包络线为可编辑闭合多段线；AABB/OBB 中心与形心为原生 POINT 实体。分析元素与标注使用独立图层。原生 TEXT 使用字体样式，目标 CAD 环境需有相应字体。

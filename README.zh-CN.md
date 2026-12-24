@@ -82,7 +82,7 @@ AHS 是一款伴随式工业软件（Attached Industrial Software）：不替代
 
 ### 分析图接入 CAD 与科研排版
 
-[![1.1.4 实际导出的截面分析图，包含独立勾选的框线与轴线](assets/views/editor114/svg-preview.png)](examples/geometry-editor/GE-114-section.svg)
+[![基于 AHS 1.1.4 真实导出数据的科研排版图：框线、中心与轴线清晰区分](assets/diagrams/graded-envelope-example.svg)](examples/geometry-editor/GE-114-section.svg)
 
 | Desktop 1.1.4 实际样例 | 二次使用 |
 |---|---|

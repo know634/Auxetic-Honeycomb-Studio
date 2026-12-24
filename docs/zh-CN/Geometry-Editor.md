@@ -16,7 +16,7 @@
 |---|---|---|
 | [预览](../../assets/views/editor114/linear.png) | [预览](../../assets/views/editor114/polar.png) | [预览](../../assets/views/editor114/uv.png) |
 
-上述存档弹窗记录了 1.1.3 引入的阵列能力，1.1.4 统一了入口和对象模型。**[1.1.4 样例](../../examples/geometry-editor/README.md)** 是六实例梯度 UV 结构。几何设计是后续材料/结构研究的输入，不是实测力学响应。
+上述存档弹窗记录了 1.1.3 引入的阵列能力，1.1.4 统一了入口和对象模型。**[1.1.4 样例](../../examples/geometry-editor/README.md)** 是由斜交 3 × 3 UV 阵列裁取的六实例梯度内凹胞元片。几何设计是后续材料/结构研究的输入，不是实测力学响应。
 
 <a id="rib-thickness"></a>
 
