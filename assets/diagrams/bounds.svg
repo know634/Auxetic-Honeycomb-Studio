@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="376" viewBox="0 0 1080 376"><title>Editable outlines on the same rotated wire</title><rect width="1080" height="376" fill="#f8fbfb"/>
-<text x="180" y="49" fill="#102f40" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-weight="700" font-size="26">AABB</text>
+<text x="180" y="49" fill="#102f40" text-anchor="middle" font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif" font-weight="700" font-size="26">AABB</text>
 <path d="M84.476,291.000 275.524,291.000 275.524,85.000 84.476,85.000 84.476,291.000Z" stroke="#ad500a" stroke-width="4" fill="#ecf6f6" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
 <path d="M84.476,291.000 141.449,159.632 275.524,209.905 109.770,85.000 84.476,291.000Z" stroke="#006d69" stroke-width="5" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
 <path d="M84.476,291.000 275.524,291.000 275.524,85.000 84.476,85.000 84.476,291.000Z" stroke="#ad500a" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="9 5"/>
@@ -7,9 +7,9 @@
 <circle cx="275.5240203350516" cy="291.0" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
 <circle cx="275.5240203350516" cy="85.00000000000001" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
 <circle cx="84.4759796649484" cy="85.00000000000001" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
-<text x="180" y="346" fill="#415f70" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="29">526.26 mm²</text>
+<text x="180" y="346" fill="#415f70" text-anchor="middle" font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif" font-weight="400" font-size="29">526.26 mm²</text>
 <path d="M360 30v316" stroke="#d8e8e9" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
-<text x="540" y="49" fill="#102f40" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-weight="700" font-size="26">OBB</text>
+<text x="540" y="49" fill="#102f40" text-anchor="middle" font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif" font-weight="700" font-size="26">OBB</text>
 <path d="M649.154,223.242 489.526,291.000 430.846,152.758 590.474,85.000 649.154,223.242Z" stroke="#ad500a" stroke-width="4" fill="#ecf6f6" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
 <path d="M489.526,291.000 537.129,181.237 649.154,223.242 510.660,118.879 489.526,291.000Z" stroke="#006d69" stroke-width="5" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
 <path d="M649.154,223.242 489.526,291.000 430.846,152.758 590.474,85.000 649.154,223.242Z" stroke="#ad500a" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="9 5"/>
@@ -17,14 +17,14 @@
 <circle cx="489.52609659057316" cy="291.0" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
 <circle cx="430.8458810720216" cy="152.75807544357264" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
 <circle cx="590.4739034094272" cy="85.0" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
-<text x="540" y="346" fill="#415f70" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="29">498.83 mm²</text>
+<text x="540" y="346" fill="#415f70" text-anchor="middle" font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif" font-weight="400" font-size="29">498.83 mm²</text>
 <path d="M720 30v316" stroke="#d8e8e9" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
-<text x="900" y="49" fill="#102f40" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-weight="700" font-size="26">Convex hull</text>
+<text x="900" y="49" fill="#102f40" text-anchor="middle" font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif" font-weight="700" font-size="26">Convex hull</text>
 <path d="M804.476,291.000 829.770,85.000 995.524,209.905 804.476,291.000Z" stroke="#ad500a" stroke-width="4" fill="#ecf6f6" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
 <path d="M804.476,291.000 861.449,159.632 995.524,209.905 829.770,85.000 804.476,291.000Z" stroke="#006d69" stroke-width="5" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="none"/>
 <path d="M804.476,291.000 829.770,85.000 995.524,209.905 804.476,291.000Z" stroke="#ad500a" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linejoin="round" stroke-dasharray="9 5"/>
 <circle cx="804.4759796649485" cy="291.0" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
 <circle cx="829.7695978640734" cy="85.00000000000001" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
 <circle cx="995.5240203350517" cy="209.90491804935286" r="5" stroke="#ad500a" stroke-width="3" fill="#fff"/>
-<text x="900" y="346" fill="#415f70" text-anchor="middle" font-family="Times New Roman,Liberation Serif,serif" font-weight="400" font-size="29">249.42 mm²</text>
+<text x="900" y="346" fill="#415f70" text-anchor="middle" font-family="Times New Roman, Liberation Serif, Noto Serif CJK SC, SimSun, serif" font-weight="400" font-size="29">249.42 mm²</text>
 </svg>
